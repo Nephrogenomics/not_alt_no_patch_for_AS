@@ -24,6 +24,7 @@ code/run_p14.sh, run_p14_patches.sh   hg38.p14 drivers (gene level; per-patch, F
 code/fig5_patches.py         manuscript Fig. 5
 code/project_bed.py          lift a primary BED onto the ALT / fix / novel contigs (projected BED)
 code/run_projected_bed.sh, summarize_projbed.py   projected-BED emulation (results/projbed_*)
+code/clinical_genes.py       disease genes (GenCC, ACMG SF v3.3) among the genes predicted to lose reads
 code/make_alt_gene_bed.py    genes of the primary assembly that have an ALT / HLA / fix-patch counterpart
 code/as_altmapping_demo.py   legacy (V13 Figs. 2 and 5): primary-hit rule only
 code/build_t2t_patch_and_run.sh  legacy T2T + patch driver (see caveats below)
@@ -238,6 +239,36 @@ Overall under hg38.p14: 0.40 → 0.97 (primary-hit), 0.92 → 1.00 (readfish), 0
   primary alignment without a MAPQ filter.
 
 Full values: `results/projbed_numbers.txt`, `projbed_genes.tsv`, `projbed_divergence.tsv`.
+
+## Clinical reach (`code/clinical_genes.py`)
+
+```bash
+python3 code/clinical_genes.py --gencc gencc_submissions.tsv --sf acmg_sf_v3.3.txt
+```
+
+The GenCC submissions export (https://search.thegencc.org/download/action/submissions-export-tsv,
+downloaded 2026-12-11) and the ACMG SF v3.3 gene list (Lee et al., Genet Med 2025,
+doi:10.1016/j.gim.2025.101454) are not distributed here. A gene counts as a disease gene when at least one
+GenCC submitter classifies it Definitive, Strong or Moderate. Keep-rates are those of
+`results/p14_gene_keep.tsv` (primary-hit rule, gene ± 2 kb).
+
+| capture reference | genes with keep < 0.5 | of which disease genes | ACMG SF |
+|---|---|---|---|
+| primary + 261 ALT | 341 | 55 | 0 |
+| primary + fix patches | 242 | 47 | 1 (*COL3A1*) |
+| primary + novel patches | 63 | 12 | 0 |
+| hg38.p14 | 680 | 114 | 3 (*COL3A1*, *GAA*, *PTEN*) |
+
+- 325 of the 1,673 genes with a counterpart contig are established disease genes, and 7 are on the ACMG SF
+  list.
+- Under hg38.p14 the six actionable genes that lose reads are *COL3A1* 0.44, *GAA* 0.47, *PTEN* 0.49 and
+  *APOB* 0.51 (fix patches), *MYH11* 0.54 (ALT) and *SDHB* 0.69 (fix).
+- Disease genes below 0.5 include *CYP21A2*, *TNXB*, *TAP1*/*TAP2*, *PSMB8*/*PSMB9*, *SMN2*, *HRAS*, *SMARCB1*,
+  *ZAP70*, *ORAI1*, *SURF1* and *ALMS1*.
+- Under the readfish rule, 8 of the 114 stay below 0.8.
+- A gene value averages the gene ± 2 kb; a patch may cover only part of a gene.
+
+Full list: `results/clinical_genes_genes.tsv`; numbers: `results/clinical_genes_numbers.txt`.
 
 ## Caveats on the legacy T2T / CFHR3-CFHR1 demonstration (V13 Fig. 5)
 

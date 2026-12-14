@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite it and the article."
 type: software
 title: "No alt, no patch: code, capture BED files and emulation results"
-version: 1.0.0
+version: 1.1.0
 license: AGPL-3.0-only
 repository-code: "https://github.com/Nephrogenomics/not_alt_no_patch_for_AS"
 authors:

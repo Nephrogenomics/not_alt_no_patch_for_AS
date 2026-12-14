@@ -26,6 +26,7 @@ code/fig6_emulation.py       manuscript Figure 6
 code/project_bed.py          lift a primary BED onto the ALT / fix / novel contigs (projected BED)
 code/run_projected_bed.sh, summarize_projbed.py   projected-BED emulation (results/projbed_*)
 code/clinical_genes.py       disease genes (GenCC, ACMG SF v3.3) among the genes predicted to lose reads
+code/run_fulllen.sh, fulllen_alt_aware.py   whole long reads outside adaptive sampling (results/fulllen_genes.tsv)
 code/make_alt_gene_bed.py    genes of the primary assembly that have an ALT / HLA / fix-patch counterpart
 code/as_altmapping_demo.py   legacy (V13 Figs. 2 and 5): primary-hit rule only
 code/build_t2t_patch_and_run.sh  legacy T2T + patch driver (see caveats below)
@@ -324,6 +325,22 @@ Against the primary assembly alone, one disease gene is below 0.8 and none below
 - A gene value averages the gene ± 2 kb; a patch may cover only part of a gene.
 
 Full list: `results/clinical_genes_genes.tsv`; numbers: `results/clinical_genes_numbers.txt`.
+
+## Whole long reads, outside adaptive sampling (`code/run_fulllen.sh`)
+
+Reads of 6 and 15 kb simulated from the 1,673 genes (primary haplotype, 1 % error, 50 per gene), aligned with minimap2
+2.30 map-ont. A read is usable when its primary alignment is on a target gene with MAPQ >= 1.
+
+| reference | 6 kb | 15 kb |
+|---|---|---|
+| primary only | 99.6 % | 99.9 % |
+| + 261 ALT | 78 % | 83 % |
+| hg38.p14 | 44 % | 52 % |
+| hg38.p14, minimap2 `--alt` (20 reads per gene) | 99.7 % | not run |
+
+Length helps where the copies differ, not where they are identical: *ADAMTS13*, *GAA* and *ZAP70* have no usable read
+against hg38.p14 at either length. `--alt` takes the list of non-primary contigs and is off by default. Simulation
+only, without variant calling. Per gene: `results/fulllen_genes.tsv`.
 
 ## Caveats on the legacy T2T / CFHR3-CFHR1 demonstration (V13 Fig. 5)
 

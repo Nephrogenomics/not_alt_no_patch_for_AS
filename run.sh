@@ -56,11 +56,11 @@ if [ "$LEGACY" = "--legacy" ]; then
   DEMO="$HERE/code/as_altmapping_demo.py"
   echo "[legacy] V13 Fig. 2 (primary-hit rule only)"
   python3 "$DEMO" --alt-ref "$WORK/mhc_ALT_HLA.fa" --noalt-ref "$WORK/mhc_noalt.fa" --target-bed "$V6" \
-      --simulate 3000 --region chr6:31887785-31962084 --out "$HERE/results/fig2_mhc_alt"
+      --simulate 3000 --region chr6:31887785-31962084 --out "$HERE/results/emu_mhc_alt"
   printf 'chr1\t196598161\t197040250\n' > "$WORK/RCA_cluster.bed"
   echo "[legacy] V13 Fig. 5 (CFHR3-CFHR1 masked) — see README: placement metric, not a capture loss"
   python3 "$DEMO" --alt-ref "$WORK/chr1_RCAdel.fa" --noalt-ref "$WORK/chr1_RCApresent.fa" \
       --target-bed "$WORK/RCA_cluster.bed" --simulate 3000 --region chr1:196745000-196805000 \
-      --out "$HERE/results/fig3_rca_cfhr_t2t"
+      --out "$HERE/results/emu_rca_cfhr_t2t"
 fi
 echo "[done] results in $HERE/results/"

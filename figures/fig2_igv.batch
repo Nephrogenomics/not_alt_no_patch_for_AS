@@ -1,0 +1,20 @@
+new
+genome hg38
+preference SAM.DOWNSAMPLE_READS false
+preference SAM.FILTER_SECONDARY_ALIGNMENTS true
+preference SAM.FILTER_SUPPLEMENTARY_ALIGNMENTS true
+preference SAM.SHOW_SOFT_CLIPPED false
+preference SAM.QUICK_CONSENSUS_MODE true
+preference SAM.SHOW_INSERTION_MARKERS false
+preference SAM.HIDE_SMALL_INDEL true
+preference SAM.SMALL_INDEL_BP_THRESHOLD 30
+preference SAM.SHOW_CENTER_LINE false
+load <folder holding the region BAM>/P049_depleted_sample.bam
+goto chr6:31916700-31951833 chr1:207752038-207795516
+expand P049_depleted_sample.bam
+collapse Refseq All
+setDataRange 0,70
+maxPanelHeight 2000
+snapshotDirectory <folder holding the region BAM>
+snapshot Figure2_IGV_P049_raw.png
+snapshot Figure2_IGV_P049_raw.svg

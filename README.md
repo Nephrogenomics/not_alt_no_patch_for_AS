@@ -1,6 +1,6 @@
-# No ALT, no patch — adaptive-sampling capture-reference emulation
+# No ALT, no patch — capture references for nanopore adaptive sampling
 
-Code and data for the in-silico part of **"No alt, no patch: ALT contigs in the capture reference
+Code, target BED files and emulation results of **"No alt, no patch: ALT contigs in the capture reference
 deplete MHC coverage under nanopore adaptive sampling."**
 
 Oxford Nanopore adaptive sampling (AS) decides in real time whether to keep or eject each nascent
@@ -20,8 +20,9 @@ Two questions must therefore be kept apart:
 ```
 code/as_emulate.py           emulator: several capture references x decision rules x best_n x prefix length
 code/patch_divergence.py     per-contig alignment to the primary region, 10-kb divergence windows
-code/run_p14.sh, run_p14_patches.sh   hg38.p14 drivers (gene level; per-patch, Fig. 5)
-code/fig5_patches.py         manuscript Fig. 5
+code/run_p14.sh, run_p14_patches.sh   hg38.p14 drivers (gene level; per-patch, Figure 7)
+code/fig7_patches.py         manuscript Figure 7
+code/fig6_emulation.py       manuscript Figure 6
 code/project_bed.py          lift a primary BED onto the ALT / fix / novel contigs (projected BED)
 code/run_projected_bed.sh, summarize_projbed.py   projected-BED emulation (results/projbed_*)
 code/clinical_genes.py       disease genes (GenCC, ACMG SF v3.3) among the genes predicted to lose reads
@@ -32,8 +33,58 @@ data/CKD_SU_V6_no_alt.bed    study capture panel, primary-only
 data/CKD_SU_V6_plus_alt.bed  same panel + the ALT intervals of an HLA-aware panel
 data/loci_mhc.bed            MHC loci + a non-MHC chr6 control used for the emulation
 results/emu_mhc_*            emulation output (summary TSV, figure)
+cohort/, figures/            cohort statistics and manuscript figures (see the map below)
+bed/                         clinical capture BEDs
+requirements.txt             Python packages (versions used)
 run.sh                       one-command reproduction from hs38DH.fa
 ```
+
+## Manuscript map
+
+Every figure, table and cohort number of the manuscript, and the script that produces it. The cohort
+scripts read the coded Additional files of the article, which are not copied here: pass the folder that holds
+them (`Additional_file_N_*`); no sequence data are needed
+except where stated.
+
+| Manuscript item | Script | Input |
+|---|---|---|
+| Figure 1 | `figures/fig1_observation.py <supp dir> <out dir>` | Additional file 2 |
+| Figure 2 | IGV 2.18.2, batch script `figures/fig2_igv.batch` (region BAM not distributed; SA, MM, ML and MN tags removed), then `figures/fig2_svg_to_pdf.py` (IGV's SVG snapshot to a vector PDF, track names shortened, text not clipped; needs rsvg-convert) | CRAM of P049, C2-CFB and CD46 regions |
+| Figure 3 | `figures/fig3_reference_change.py <supp dir> <out dir>` | Additional file 2 |
+| Figure 4 | `figures/fig4_locus_depth.py <supp dir> <out dir> [capture BED]` | Additional file 4, `bed/CKD_SU_V6_no_alt.bed` |
+| Figure 5 | `figures/fig5_read_length.py <supp dir> <out dir>` | `data/fig5_reads.tsv`, `data/fig5_read_lengths.tsv`, Additional file 5 |
+| Figure 6 | `code/fig6_emulation.py` | `results/emu_mhc_summary.tsv` (from `run.sh`) |
+| Figure 7 | `code/fig7_patches.py`, via `code/run_p14_patches.sh` | hg38.p14 FASTA (`results/fig7_patches*`) |
+| Graphical abstract | `figures/graphical_abstract.py <out dir>` | numbers of the manuscript |
+| Additional file 3, Figure S1 | `figures/figS1_cohort_flow.py <supp dir> <out dir> [gm]` | Additional file 2 |
+| Additional file 3, Figure S2, Additional file 3, Table S5 | `figures/figS2_run_logs.py <out dir>` | `data/tableS5_run_logs.tsv` (MinKNOW sequencing summaries and adaptive-sampling logs of 18 libraries, summarised per coded library) |
+| Tables 1 and 2, Additional file 1 (written as `Additional_file_1.csv`) | `cohort/rebuild_from_sample_index.py <supp dir> [out dir]` | Additional file 2 and 5 |
+| Statistical tests (Figures 1 and 3, Table 2 A vs B, Additional file 3, Table S2, run-date OR) | `cohort/compute_statistics.py <supp dir>` | Additional file 2 |
+| Depths and per-locus ratios from the sequence data | `cohort/reproduce_no_alt_no_patch.py` | per-sample gVCF and CRAM (not public) |
+| MinKNOW rejections (Additional file 3, Table S3) | `cohort/endreason_analysis.py <run-report dir> <sample key> <Additional file 2>` | run reports joined to read identifiers (not public) |
+| Additional file 6, clinical reach of the loss | `code/run_p14.sh`, then `code/clinical_genes.py --af6` | hg38.p14 FASTA, GenCC export, ACMG SF list |
+| Additional file 7 | `code/run_projected_bed.sh`, `code/summarize_projbed.py` (tables joined from `results/projbed_*`) | hg38.p14 FASTA |
+
+**MHC-wide depletion index** (Table 2; column `MHC_index_mean_depth` of Additional file 2): per sample, the
+median of the four MHC ratios `fold_CFB`, `fold_C2`, `fold_HLA_classI` and `fold_HLA_classII`, each divided by
+`fold_C3_CD46`.
+
+`data/fig5_reads.tsv` gives the coded coordinates and lengths of the reads of the C2-CFB window of P110 and P108
+(the pair of Figures 4 and 5), without sequence or CIGAR.
+
+### Target BED files (`bed/`)
+
+The clinical capture BEDs, as archived and loaded on the instruments. They are kept byte for byte:
+some contain blank or tab-only lines, CRLF line endings or an empty name column, which MinKNOW
+accepted. `Twist_5000_custom.bed` and `adaptive_ORKID_v2b.bed` are deposited under neutral names, because
+their original names could identify a person; the coded sample index uses the same neutral names.
+`adaptive_ORKID_v2b.bed` is the archived file taken to be the BED named in the run records, which do not
+keep a copy of the BED.
+The run records name `CKD_SU_V6_X.bed` for one sample, and two archived versions of it exist, both
+deposited in `bed/CKD_SU_V6_X_candidates/`. They carry the same two ALT intervals, so the ALT status
+of that sample does not depend on which one was loaded. `CKD_v8_plus_ISGF3.merged.bed` (CKD_V8 generation
+extended to the ISGF3 genes, 76 Mb, no ALT interval) was used for two samples captured against
+`GRCh38_chr_noAlt.fa`.
 
 No human sequencing data are distributed. Reads are simulated from the reference (ground truth by
 construction), or taken from a public whole-genome ONT BAM with `--reads-bam`.
@@ -141,7 +192,7 @@ Number of genes with keep-rate < 0.5 under the primary-hit rule:
   primary region. This is approximate (patch orientation and indels are ignored), so use those
   values for direction only.
 
-### General or patch-specific? (`code/run_p14_patches.sh`, manuscript Fig. 5)
+### General or patch-specific? (`code/run_p14_patches.sh`, manuscript Figure 7)
 
 ```bash
 bash code/run_p14_patches.sh      # after run_p14.sh; about 25 min on 8 cores
@@ -152,8 +203,8 @@ minimap2 asm20 through mappy, in 50-kb chunks) and cut into 10-kb windows of loc
 (mismatches + indel events per kb). Each window is sampled with 20 molecules from the **primary
 haplotype** and 20 from the **contig haplotype**. Capture is emulated against the primary assembly plus
 the contig's own class; the target BED is the primary regions of all contigs (17,255 windows, 507
-contigs). `code/fig5_patches.py` draws the figure and writes `results/fig5_patches_windows.tsv`,
-`results/fig5_patches_contigs.tsv` and `results/fig5_patches_numbers.txt`.
+contigs). `code/fig7_patches.py` draws the figure and writes `results/fig7_patches_windows.tsv`,
+`results/fig7_patches_contigs.tsv` and `results/fig7_patches_numbers.txt`.
 
 The answer is **both**:
 
@@ -178,7 +229,7 @@ The answer is **both**:
   secondary alignment to fall back on.
 - Against the primary assembly alone, contig-haplotype reads are kept at 0.95–0.99, or 0.83 for the most
   divergent fix windows. This is the control.
-- Gene values in Fig. 5c average 10-kb windows and differ slightly from the gene ± 2 kb values of
+- Gene values in Figure 7c average 10-kb windows and differ slightly from the gene ± 2 kb values of
   `p14_gene_keep.tsv`.
 - One patch (chr22_ML143378v1_fix) crashed mappy with 50-kb chunks and was re-aligned with 10-kb chunks.
   Five contigs yielded no window of at least 2 kb.
@@ -192,7 +243,7 @@ bash code/run_projected_bed.sh     # after run_p14.sh and run_p14_patches.sh
 A capture BED in primary coordinates says nothing about the ALT and patch contigs. A read whose primary
 alignment lands on a contig copy of a target is therefore off target. The alternative to removing the
 contigs is to keep them and add their coordinates to the BED. `code/project_bed.py` lifts a BED onto
-every contig through the 10-kb alignment windows of Fig. 5 (linear interpolation inside each window,
+every contig through the 10-kb alignment windows of Figure 7 (linear interpolation inside each window,
 pieces merged with 1-kb tolerance). `as_emulate.py --extra-bed TAG=BED` decides each read against
 several BEDs on the same alignments. `results/CKD_SU_V6_projected.bed` is the study panel projected
 this way (1,230 intervals).
@@ -213,7 +264,7 @@ primary-hit rule; keep-rate primary / contig haplotype):
 | *ADAMTS13* (fix) | 0.40 / 0.44 | 0.40 / 0.44 | 0.40 / 0.44 | 1.00 / 1.00 |
 | *CFH* (novel) | 0.68 / 0.28 | 0.68 / 0.28 | 0.68 / 0.28 | 1.00 / 1.00 |
 
-**Genome-wide windows** (the 17,255 windows of Fig. 5, each contig with primary + its own class,
+**Genome-wide windows** (the 17,255 windows of Figure 7, each contig with primary + its own class,
 primary-hit rule, primary / contig haplotype):
 
 | diff/kb | standard BED | projected BED |
@@ -252,12 +303,16 @@ doi:10.1016/j.gim.2025.101454) are not distributed here. A gene counts as a dise
 GenCC submitter classifies it Definitive, Strong or Moderate. Keep-rates are those of
 `results/p14_gene_keep.tsv` (primary-hit rule, gene ± 2 kb).
 
-| capture reference | genes with keep < 0.5 | of which disease genes | ACMG SF |
-|---|---|---|---|
-| primary + 261 ALT | 341 | 55 | 0 |
-| primary + fix patches | 242 | 47 | 1 (*COL3A1*) |
-| primary + novel patches | 63 | 12 | 0 |
-| hg38.p14 | 680 | 114 | 3 (*COL3A1*, *GAA*, *PTEN*) |
+| capture reference | genes with keep < 0.5 | of which disease genes | of which ACMG SF | disease genes with keep < 0.8 |
+|---|---|---|---|---|
+| primary + 261 ALT | 341 | 55 | 0 | 127 |
+| primary + fix patches | 242 | 47 | 1 (*COL3A1*) | 141 |
+| primary + novel patches | 63 | 12 | 0 | 37 |
+| hg38.p14 | 680 | 114 | 3 (*COL3A1*, *GAA*, *PTEN*) | 285 |
+
+The rows are separate counts, not subsets of one another. An identical copy leaves a keep-rate close to 0.5, so the
+count below 0.5 is sensitive to sampling (100 molecules per gene); the count below 0.8 is the more robust one.
+Against the primary assembly alone, one disease gene is below 0.8 and none below 0.5.
 
 - 325 of the 1,673 genes with a counterpart contig are established disease genes, and 7 are on the ACMG SF
   list.
@@ -286,6 +341,8 @@ CHM13. To test a real T2T capture reference, use `as_emulate.py --ref chm13=… 
 in CHM13 coordinates>` and read `keep_rate`, not `placement_ok`.
 
 ## Citation
+
+Please cite the article and the archived version of this repository (`CITATION.cff`).
 
 - Hamza A, et al. Eur J Hum Genet. 2023;31:730-732. doi:10.1038/s41431-023-01350-8.
 - Payne A, et al. Readfish. Nat Biotechnol. 2021;39:442-450. Li H. Minimap2. Bioinformatics 2018.

@@ -3,6 +3,11 @@ keep < 0.5 with ALT: 341 genes, 55 disease genes, 0 ACMG SF ()
 keep < 0.5 with fix: 242 genes, 47 disease genes, 1 ACMG SF (COL3A1)
 keep < 0.5 with novel: 63 genes, 12 disease genes, 0 ACMG SF ()
 keep < 0.5 with hg38.p14: 680 genes, 114 disease genes, 3 ACMG SF (COL3A1, GAA, PTEN)
+keep < 0.8 with primary only: 1 disease genes, 0 ACMG SF
+keep < 0.8 with ALT: 127 disease genes, 1 ACMG SF
+keep < 0.8 with fix: 141 disease genes, 5 ACMG SF
+keep < 0.8 with novel: 37 disease genes, 0 ACMG SF
+keep < 0.8 with hg38.p14: 285 disease genes, 6 ACMG SF
 of these disease genes, still < 0.8 under the readfish rule: 8 (CNOT3, GP6, MBOAT7, NEU1, NLRP2, NLRP7, PRPF31, PSMB9)
 ACMG SF genes with a counterpart (class: primary-only / +ALT / +fix / +novel / hg38.p14 / readfish):
   APOB (fix): 1.00 / 1.00 / 0.50 / 1.00 / 0.51 / 1.00

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 2 — emulate the ONT adaptive-sampling (AS) keep/eject decision to show that ALT/HLA
+"""Early-draft demonstration (not a figure of the manuscript) — emulate the ONT adaptive-sampling (AS) keep/eject decision to show that ALT/HLA
 contigs in the capture reference are what deplete MHC (CFB/C2) reads.
 
 Mechanism under test (no new sequencing needed): MinKNOW/readfish aligns each nascent read's
@@ -28,7 +28,7 @@ Run on mesu (needs mappy + pysam; matplotlib for the figure). Example:
       --noalt-ref /scratch/$USER/ref/GRCh38-GIABv3_std.fa \
       --target-bed CKD_SU_V6_no_alt.bed \
       --reads-bam <wgs_ont_control>.bam --region chr6:31900000-31960000 \
-      --prefix-len 400 --out fig2_as_altmapping
+      --prefix-len 400 --out as_altmapping_demo
 """
 import argparse, sys, os, random
 
@@ -203,7 +203,7 @@ def main():
                     help="[simulate mode] a read is 'correctly placed' only if kept AND its best hit is on the "
                          "true contig within this many kb of its simulated origin; else mis-placed/lost. Reports "
                          "the locus-integrity metric (the one that matters at segmental-duplication loci like RCA).")
-    ap.add_argument("--out", default="fig2_as_altmapping")
+    ap.add_argument("--out", default="as_altmapping_demo")
     args = ap.parse_args()
 
     # validate inputs early with a clear message (an empty path usually means a shell $(find ...)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Manuscript Figure 5: is the capture loss caused by patches general, or set by each patch's sequence?
+"""Manuscript Figure 7: is the capture loss caused by patches general, or set by each patch's sequence?
 
 Inputs: patch_divergence.py windows/segments tables and the as_emulate.py summary of run_p14_patches.sh.
 Each 10-kb window of every ALT / fix / novel contig alignment was sampled from the primary haplotype and

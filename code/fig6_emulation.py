@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Manuscript Figure 2 from results/emu_mhc_summary.tsv (as_emulate.py output).
+"""Manuscript Figure 6 from results/emu_mhc_summary.tsv (as_emulate.py output).
 
 A  keep-rate under the primary-hit rule, per MHC locus, for four capture references
    (alt-free; ALT haplotypes only; HLA contigs only; both = hs38DH)
 B  CFB keep-rate under each decision rule, alt-free vs hs38DH
 C  calibration on the cohort: predicted ejected fraction (1 - keep) under each rule versus the
-   observed fraction of reads < 1 kb (median per sample, Additional file 5), CFB and C4A-C4B,
+   observed fraction of reads < 1 kb (median per sample, Supplementary Data 5), CFB and C4A-C4B,
    under each capture reference
 
-Usage: python3 fig2_emulation.py results/emu_mhc_summary.tsv results/fig2_emulation
+Usage: python3 fig6_emulation.py results/emu_mhc_summary.tsv results/fig6_emulation
 """
 import csv, sys
 import matplotlib
@@ -28,8 +28,8 @@ def k(locus, ref, rule, bn="5"):
     raise KeyError((locus, ref, rule, bn))
 
 
-# observed: median per-sample % of reads < 1 kb (Additional file 5, n = 108 / 24)
-OBS = {("CFB", "hs38DH"): 75.2, ("C4A_C4B", "hs38DH"): 75.9,
+# observed: median per-sample % of reads < 1 kb (Supplementary Data 5, n = 105 / 24)
+OBS = {("CFB", "hs38DH"): 75.4, ("C4A_C4B", "hs38DH"): 76.1,
        ("CFB", "noalt"): 2.55, ("C4A_C4B", "noalt"): 4.35}
 
 BLUE, ORANGE, PURPLE, INK = "#1f6fb2", "#c75a34", "#7d5ba6", "#3a3a3a"
@@ -56,7 +56,7 @@ ax.set_ylabel("keep-rate (primary-hit rule)")
 ax.yaxis.grid(True, color="#e6e6e6", lw=0.6)
 ax.set_axisbelow(True)
 ax.legend(fontsize=6.5, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.22), ncol=2)
-ax.set_title("A", loc="left", fontweight="bold", x=-0.18)
+ax.set_title("a", loc="left", fontweight="bold", x=-0.18)
 
 # ---------------- B
 ax = fig.add_subplot(gs[1])
@@ -76,7 +76,7 @@ ax.set_ylabel("CFB keep-rate")
 ax.yaxis.grid(True, color="#e6e6e6", lw=0.6)
 ax.set_axisbelow(True)
 ax.legend(fontsize=6.5, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.22), ncol=2)
-ax.set_title("B", loc="left", fontweight="bold", x=-0.3)
+ax.set_title("b", loc="left", fontweight="bold", x=-0.3)
 
 # ---------------- C
 ax = fig.add_subplot(gs[2])
@@ -98,7 +98,7 @@ ax.yaxis.grid(True, color="#e6e6e6", lw=0.6)
 ax.set_axisbelow(True)
 ax.legend(fontsize=6.2, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.3), ncol=2,
           handletextpad=0.3, columnspacing=0.8)
-ax.set_title("C", loc="left", fontweight="bold", x=-0.25)
+ax.set_title("c", loc="left", fontweight="bold", x=-0.25)
 
 for ext in ("png", "pdf"):
     fig.savefig(f"{out}.{ext}", dpi=300, bbox_inches="tight")

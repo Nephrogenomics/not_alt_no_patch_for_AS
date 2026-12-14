@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it and the article."
+type: software
+title: "No alt, no patch: code, capture BED files and emulation results"
+version: 1.0.0
+license: AGPL-3.0-only
+repository-code: "https://github.com/Nephrogenomics/not_alt_no_patch_for_AS"
+authors:
+  - family-names: Yousfi
+    given-names: Nadhir
+    orcid: "https://orcid.org/0000-0002-6801-6311"
+  - family-names: Georget
+    given-names: Mathieu
+    orcid: "https://orcid.org/0000-0002-7963-8124"
+  - family-names: Bensouna
+    given-names: Ilias
+    orcid: "https://orcid.org/0009-0006-4788-7974"
+  - family-names: Mesnard
+    given-names: Laurent
+    orcid: "https://orcid.org/0000-0002-0339-3757"

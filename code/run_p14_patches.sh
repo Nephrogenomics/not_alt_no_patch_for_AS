@@ -1,12 +1,12 @@
 #!/bin/bash
-# Per-patch "no patch" emulation (manuscript Fig. 5). Run after code/run_p14.sh (needs work/p14).
+# Per-patch "no patch" emulation (manuscript Figure 7). Run after code/run_p14.sh (needs work/p14).
 #
 # 1. every ALT / fix / novel contig of hg38.p14 is aligned to its primary region and cut into 10-kb windows
 #    of local divergence (code/patch_divergence.py);
 # 2. each window is sampled twice, from the primary haplotype and from the contig haplotype, and the
 #    capture decision is emulated against the primary assembly alone, the primary assembly plus each
 #    contig class, and the full hg38.p14 (target BED = the primary regions of all contigs);
-# 3. code/fig5_patches.py draws Fig. 5 and writes the per-window and per-contig tables.
+# 3. code/fig7_patches.py draws manuscript Figure 7 and writes the per-window and per-contig tables.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 P14="${P14:-$HERE/work/p14}"; WORK="${WORK:-$HERE/work/p14div}"; mkdir -p "$WORK" "$HERE/results"
@@ -23,5 +23,5 @@ python3 "$HERE/code/as_emulate.py" \
     --source-ref "$P14/p14_full.fa" --target-bed "$WORK/div_target.bed" --loci-bed "$WORK/div_loci.bed" \
     --simulate "$N" --prefix-len 400 --best-n 5 --threads "$THREADS" --no-figure --out "$WORK/emu"
 
-python3 "$HERE/code/fig5_patches.py" --windows "$WORK/div_windows.tsv" --segments "$WORK/div_segments.tsv" \
-    --emu "$WORK/emu_summary.tsv" --genes "$HERE/results/p14_gene_keep.tsv" --out "$HERE/results/fig5_patches"
+python3 "$HERE/code/fig7_patches.py" --windows "$WORK/div_windows.tsv" --segments "$WORK/div_segments.tsv" \
+    --emu "$WORK/emu_summary.tsv" --genes "$HERE/results/p14_gene_keep.tsv" --out "$HERE/results/fig7_patches"

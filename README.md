@@ -27,6 +27,7 @@ code/project_bed.py          lift a primary BED onto the ALT / fix / novel conti
 code/run_projected_bed.sh, summarize_projbed.py   projected-BED emulation (results/projbed_*)
 code/clinical_genes.py       disease genes (GenCC, ACMG SF v3.3) among the genes predicted to lose reads
 code/run_fulllen.sh, fulllen_alt_aware.py   whole long reads outside adaptive sampling (results/fulllen_genes.tsv)
+code/run_shortread.sh, shortread_compare.py   short paired reads, minimap2 and bwa-mem ALT-aware (results/shortread_genes.tsv)
 code/make_alt_gene_bed.py    genes of the primary assembly that have an ALT / HLA / fix-patch counterpart
 code/as_altmapping_demo.py   legacy (V13 Figs. 2 and 5): primary-hit rule only
 code/build_t2t_patch_and_run.sh  legacy T2T + patch driver (see caveats below)
@@ -341,6 +342,26 @@ Reads of 6 and 15 kb simulated from the 1,673 genes (primary haplotype, 1 % erro
 Length helps where the copies differ, not where they are identical: *ADAMTS13*, *GAA* and *ZAP70* have no usable read
 against hg38.p14 at either length. `--alt` takes the list of non-primary contigs and is off by default. Simulation
 only, without variant calling. Per gene: `results/fulllen_genes.tsv`.
+
+## Short paired reads, minimap2 and bwa-mem (`code/run_shortread.sh`)
+
+Pairs of 2 x 150 and 2 x 100 b (insert 400 +/- 50 b, 0.2 % substitutions, 100 fragments per gene) simulated from the same
+genes. Usable as above (primary alignment on the gene, MAPQ >= 1). bwa-mem 0.7.19; its ALT-aware mode reads `INDEX.alt`.
+
+| reference and aligner | 2 x 150 | 2 x 100 | disease genes < 80 % (of 325, 2 x 150) |
+|---|---|---|---|
+| primary only, minimap2 sr or bwa-mem | 93.1 % | 91.8 % (minimap2) | 5 |
+| + 261 ALT, minimap2 sr | 56.7 % | 54.7 % | 143 |
+| hg38.p14, minimap2 sr, with or without `--alt` | 16 % | 14 % | 306 |
+| hg38.p14, bwa-mem, .alt ignored (`-j`) | 15.9 % | 13.8 % | 306 |
+| hg38.p14, bwa-mem ALT-aware, all ALT contigs and patches listed | 93.1 % | 91.9 % | 5 |
+| hg38.p14, bwa-mem ALT-aware, only the 261 GRCh38 ALT contigs listed | 47.4 % | 45.9 % | 185 |
+
+Short reads lose more than long reads; what protects them is bwa-mem's ALT-aware mode, not their length. The .alt list
+distributed for GRCh38 (bwakit hs38DH) has no patch, so the patches are not covered. minimap2 `--alt` has no effect in
+the sr preset. History of `--alt` (minimap2 git): added 20 Jan 2020 (commit eb3ed69), first released in 2.18 (9 Apr 2021),
+not in the release notes or the README, one line in the man page, off by default, not exposed by mappy (used by readfish).
+Per gene: `results/shortread_genes.tsv`.
 
 ## Caveats on the legacy T2T / CFHR3-CFHR1 demonstration (V13 Fig. 5)
 

@@ -2,7 +2,7 @@
 """
 reproduce_no_alt_no_patch.py
 Reproduces every number reported in:
-  "No alt, no patch: ALT contigs in the capture reference deplete MHC coverage
+  "No alt, no patch: ALT contigs in the capture reference deplete coverage
    under nanopore adaptive sampling"
 
 WHY THIS SCRIPT EXISTS

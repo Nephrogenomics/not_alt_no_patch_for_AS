@@ -1,6 +1,6 @@
 {
   "title": "No alt, no patch: code, capture BED files and emulation results",
-  "description": "<p>Code, clinical target BED files and in-silico emulation results of the article \"No alt, no patch: ALT contigs in the capture reference deplete MHC coverage under nanopore adaptive sampling\". No patient sequence data are included.</p>",
+  "description": "<p>Code, clinical target BED files and in-silico emulation results of the article \"No alt, no patch: ALT contigs in the capture reference deplete coverage under nanopore adaptive sampling\". No patient sequence data are included.</p>",
   "upload_type": "software",
   "access_right": "open",
   "license": "agpl-3.0-only",

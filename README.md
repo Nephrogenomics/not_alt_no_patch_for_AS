@@ -1,7 +1,7 @@
 # No ALT, no patch — capture references for nanopore adaptive sampling
 
 Code, target BED files and emulation results of **"No alt, no patch: ALT contigs in the capture reference
-deplete MHC coverage under nanopore adaptive sampling."**
+deplete coverage under nanopore adaptive sampling."**
 
 Oxford Nanopore adaptive sampling (AS) decides in real time whether to keep or eject each nascent
 read by aligning its first few hundred bases against a **capture reference**. A read ejected at that

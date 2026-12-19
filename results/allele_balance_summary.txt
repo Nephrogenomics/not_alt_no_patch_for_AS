@@ -1,0 +1,46 @@
+libraries with counts: {'D': 108, 'N': 43, 'W': 0} | sites: {'CTRL': 10266, 'HLA_I': 1660, 'C2_CFB': 191, 'HLA_II': 7263}
+analysis reference of the D libraries (number of @SQ lines: count): {195: 108}
+analysis reference of the N libraries: {195: 43}
+
+median depth at the sites, per library (median of libraries):
+  C2_CFB  D 10 (n=108) | N 57 (n=43) | W NA (n=0)
+  HLA_I   D 8 (n=108) | N 58 (n=43) | W NA (n=0)
+  HLA_II  D 7 (n=108) | N 53 (n=43) | W NA (n=0)
+  CTRL    D 45 (n=108) | N 60 (n=43) | W NA (n=0)
+
+Apparent heterozygotes. het = share of (library, site) pairs; minor = mean minor-allele fraction at apparent hets;
+ref = share of reference-allele reads at apparent hets. N and W thinned to the depths of D in the same class;
+in CTRL, D, N and W are all thinned to the depths of D at C2_CFB. 95 % CI: 1,000 bootstraps of libraries.
+
+  C2_CFB  D  pairs     15851  het 0.126 (0.109-0.143)  minor 0.384 (0.379-0.389)  ref 0.517 (0.508-0.525)
+  C2_CFB  N  pairs      8150  het 0.139 (0.113-0.165)  minor 0.388 (0.386-0.389)  ref 0.509 (0.504-0.514)
+     D / N thinned, het  : 0.910 (0.730-1.152)
+     D / N thinned, minor: 0.991 (0.979-1.004)
+     D / N thinned, ref  : 1.016 (0.995-1.037)
+
+  HLA_I   D  pairs    106754  het 0.153 (0.138-0.167)  minor 0.351 (0.342-0.359)  ref 0.596 (0.578-0.614)
+  HLA_I   N  pairs     70335  het 0.226 (0.197-0.254)  minor 0.381 (0.376-0.386)  ref 0.524 (0.511-0.536)
+     D / N thinned, het  : 0.676 (0.582-0.805)
+     D / N thinned, minor: 0.921 (0.895-0.945)
+     D / N thinned, ref  : 1.138 (1.094-1.182)
+
+  HLA_II  D  pairs    374949  het 0.130 (0.110-0.153)  minor 0.350 (0.342-0.359)  ref 0.591 (0.574-0.608)
+  HLA_II  N  pairs    261465  het 0.279 (0.244-0.311)  minor 0.376 (0.373-0.379)  ref 0.545 (0.536-0.554)
+     D / N thinned, het  : 0.467 (0.383-0.574)
+     D / N thinned, minor: 0.930 (0.907-0.954)
+     D / N thinned, ref  : 1.084 (1.050-1.121)
+
+  CTRL    D  pairs    862213  het 0.198 (0.193-0.203)  minor 0.383 (0.383-0.383)  ref 0.516 (0.515-0.517)
+  CTRL    N  pairs    436365  het 0.199 (0.191-0.207)  minor 0.384 (0.384-0.384)  ref 0.515 (0.514-0.516)
+     D / N thinned, het  : 0.993 (0.953-1.039)
+     D / N thinned, minor: 0.998 (0.996-0.999)
+     D / N thinned, ref  : 1.002 (1.000-1.005)
+
+same person in a D library and in an N or W library (>= 30 informative control sites, >= 90 % identical genotypes): 0 pairs
+  At sites heterozygous in the N or W library (depth >= 12, minor >= 4 reads and >= 30 %), counts of the D library,
+  against the N or W counts thinned to the depth of the D library at the same site (depth >= 4 in D).
+  C2_CFB  no site
+  HLA_I   no site
+  HLA_II  no site
+  CTRL    no site
+  pairs: 

@@ -10,3 +10,6 @@ python3 "$HERE/code/as_emulate.py" --ref primary="$P/p14_primary.fa" --ref plus_
 python3 "$HERE/code/fulllen_alt_aware.py" --ref "$P/p14_full.fa" --primary-fai "$P/p14_primary.fa.fai" \
     --loci "$W/loci_genes.bed" --length 6000 --n 20 --out "$W/altaware_p14_6kb"
 # results/fulllen_genes.tsv joins the two outputs, one row per gene.
+
+# usable fraction at MAPQ >= 1, 5 and 20 (results/fulllen_mapq_genes.tsv)
+python3 "$HERE/code/fulllen_mapq.py"

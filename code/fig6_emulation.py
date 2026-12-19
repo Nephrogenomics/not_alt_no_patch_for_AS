@@ -63,7 +63,8 @@ ax = fig.add_subplot(gs[1])
 rules = [("primary", "5", "primary hit"), ("readfish", "5", "readfish, best_n 5"),
          ("readfish", "20", "readfish, best_n 20"), ("mapq1", "5", "primary, MAPQ ≥ 1")]
 x = np.arange(len(rules))
-for j, (ref, col, lab) in enumerate([("noalt", BLUE, "alt-free"), ("hs38DH", ORANGE, "hs38DH")]):
+# same colour per capture reference as in panel a
+for j, (ref, col, lab) in enumerate([("noalt", BLUE, "alt-free"), ("hs38DH", INK, "hs38DH (ALT + HLA)")]):
     v = [k("CFB", ref, r, bn) for r, bn, _ in rules]
     b = ax.bar(x + (j - 0.5) * 0.36, v, 0.32, color=col, label=lab)
     if ref == "hs38DH":
@@ -75,7 +76,7 @@ ax.set_ylim(0, 1.12)
 ax.set_ylabel("CFB keep-rate")
 ax.yaxis.grid(True, color="#e6e6e6", lw=0.6)
 ax.set_axisbelow(True)
-ax.legend(fontsize=6.5, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.22), ncol=2)
+ax.legend(fontsize=6.5, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.24), ncol=1)
 ax.set_title("b", loc="left", fontweight="bold", x=-0.3)
 
 # ---------------- C
@@ -87,8 +88,8 @@ marks = [("primary", "5", "o", "primary hit"), ("readfish", "5", "s", "readfish"
 x = np.arange(len(cases))
 for j, (r, bn, m, lab) in enumerate(marks):
     v = [100 * (1 - k(l, ref, r, bn)) for l, ref, _ in cases]
-    ax.scatter(x + (j - 1.5) * 0.15, v, marker=m, s=26, facecolor="white", edgecolor=INK, lw=1, label=lab, zorder=3)
-ax.scatter(x + 0.3, [OBS[(l, ref)] for l, ref, _ in cases], marker="D", s=34, color=ORANGE,
+    ax.scatter(x + (j - 1.5) * 0.15, v, marker=m, s=26, facecolor="white", edgecolor="#6b6b6b", lw=1, label=lab, zorder=3)
+ax.scatter(x + 0.3, [OBS[(l, ref)] for l, ref, _ in cases], marker="D", s=30, color="#000000",
            edgecolor="white", lw=0.8, label="observed (% reads < 1 kb)", zorder=4)
 ax.set_xticks(x)
 ax.set_xticklabels([l for _, _, l in cases], fontsize=6.5)

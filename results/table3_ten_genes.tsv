@@ -1,0 +1,11 @@
+gene	copy	AS_primary	AS_plus_ALT	AS_hg38p14	long_real_hg38p14_default	long_real_hg38p14_alt_option	short_bwa_primary	short_bwa_plus_ALT_standard_list	short_bwa_hg38p14_standard_list	short_bwa_plus_ALT_no_list	short_bwa_hg38p14_full_list
+CFB	ALT haplotype	1.00	0.23	0.23	0.00	1.00	1.00	1.00	1.00	0.01	1.00
+C2	ALT haplotype	0.99	0.23	0.26	0.00	1.00	1.00	1.00	1.00	0.01	1.00
+TNXB	ALT haplotype	0.99	0.29	0.28	0.00	1.00	0.99	0.99	0.99	0.04	0.99
+CYP21A2	ALT haplotype	0.92	0.33	0.31	0.00	0.99	0.81	0.81	0.81	0.06	0.81
+ADAMTS13	Fix patch	1.00	1.00	0.50	0.00	1.00	1.00	1.00	0.00	1.00	1.00
+PTEN	Fix patch	1.00	1.00	0.51	0.00	1.00	1.00	1.00	0.02	1.00	1.00
+ACTN4	Fix patch	1.00	1.00	0.50	0.00	1.00	1.00	1.00	0.00	1.00	1.00
+WDR45	Novel patch	0.98	0.98	0.51	0.00	1.00	1.00	1.00	0.00	1.00	1.00
+HLA-A	ALT haplotype	1.00	0.93	0.93	0.00	0.32	1.00	1.00	1.00	0.82	1.00
+HLA-DRB1	ALT haplotype	1.00	1.00	1.00	0.00	0.00	1.00	1.00	1.00	1.00	1.00

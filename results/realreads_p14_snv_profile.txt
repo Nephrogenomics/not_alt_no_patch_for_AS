@@ -1,0 +1,18 @@
+libraries: 43. Sites with an SNV on the primary assembly, by what happens on hg38.p14 with minimap2 by default:
+kept = still called in every carrier; lost = called in no carrier; mixed = neither
+class	status	sites	Ti/Tv	share_in_all_but_2_libraries_or_more	share_seen_in_one_library
+alt	kept	3226	2.52	3.4%	39.0%
+alt	lost	7820	2.22	2.6%	35.9%
+alt	mixed	849	1.98	9.0%	0.0%
+fix	kept	3345	1.97	5.2%	33.6%
+fix	lost	6141	2.13	2.4%	41.9%
+fix	mixed	141	1.80	9.9%	0.0%
+novel	kept	1040	1.97	1.0%	42.2%
+novel	lost	3455	1.97	2.3%	42.9%
+novel	mixed	162	1.28	10.5%	0.0%
+all_non_HLA	kept	7611	2.18	3.9%	37.1%
+all_non_HLA	lost	17416	2.14	2.5%	39.4%
+all_non_HLA	mixed	1152	1.83	9.3%	0.0%
+HLA	kept	705	1.78	0.0%	6.8%
+HLA	lost	11794	1.53	1.3%	12.6%
+HLA	mixed	960	1.76	26.8%	0.0%

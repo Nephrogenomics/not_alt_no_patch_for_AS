@@ -4,7 +4,7 @@
 #
 # Usage: bash code/run_p14.sh <hg38.p14.fa.gz> <fixLocations.txt.gz> <altLocations.txt.gz> <gencode.gtf.gz> <hs38DH.fa.fai>
 #   the hs38DH .fai lists the 261 original GRCh38 ALT contigs; any other *_alt contig of p14 is a novel patch
-# Outputs: results/p14_genes.bed, results/emu_p14_summary.tsv (+ work/p14/*.fa reduced references)
+# Outputs: results/p14_genes.bed, results/emu_p14_summary.tsv, results/p14_gene_keep.tsv (+ work/p14/*.fa reduced references)
 #
 # Loci = protein-coding genes (+/- 2 kb) of the primary assembly overlapped by an ALT, fix or novel patch
 # contig, plus non-patched panel controls. Each gene is sampled from the primary sequence; genes under a
@@ -14,7 +14,7 @@ set -euo pipefail
 FA="${1:?hg38.p14.fa.gz}"; FIX="${2:?fixLocations}"; ALT="${3:?altLocations}"; GTF="${4:?gtf}"; HSFAI="${5:?hs38DH.fa.fai}"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORK="${WORK:-$HERE/work/p14}"; mkdir -p "$WORK" "$HERE/results"
-THREADS="${THREADS:-8}"; N="${N:-100}"
+THREADS="${THREADS:-8}"; N="${N:-1000}"; SEED="${SEED:-20261219}"
 
 echo "[refs] splitting hg38.p14 by contig class"
 cut -f1 "$HSFAI" | grep '_alt$' > "$WORK/orig_alt.txt"
@@ -93,6 +93,7 @@ python3 "$HERE/code/as_emulate.py" \
     --ref plus_fix="$WORK/p14_primary_plus_fix.fa" --ref plus_novel="$WORK/p14_primary_plus_novel.fa" \
     --ref hg38.p14="$WORK/p14_full.fa" \
     --source-ref "$WORK/p14_full.fa" --target-bed "$WORK/target.bed" --loci-bed "$WORK/loci.bed" \
-    --simulate "$N" --prefix-len 400 --best-n 5 --threads "$THREADS" --no-figure \
+    --simulate "$N" --seed "$SEED" --prefix-len 400 --best-n 5 --threads "$THREADS" --no-figure \
     --out "$HERE/results/emu_p14"
-echo "[done] results/emu_p14_summary.tsv"
+python3 "$HERE/code/p14_gene_keep.py" "$HERE/results/emu_p14_summary.tsv" "$HERE/results/p14_genes.bed" "$HERE/data/CKD_SU_V6_no_alt.bed" "$HERE/results/p14_gene_keep.tsv"
+echo "[done] results/emu_p14_summary.tsv, results/p14_gene_keep.tsv"

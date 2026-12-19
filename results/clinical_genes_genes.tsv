@@ -1,115 +1,202 @@
 gene	chrom	start	end	counterpart_class	keep_primary_only	keep_plus_ALT	keep_plus_fix	keep_plus_novel	keep_hg38p14	keep_readfish_hg38p14	gencc_best	acmg_sf_v3.3	in_CKD_SU_V6	diseases
-GP6	chr19	55011704	55040264	alt	0.99	0.08	0.99	0.99	0.07	0.59	Definitive	no	no	platelet-type bleeding disorder 11
-NLRP2	chr19	54951129	55003142	alt	1.00	0.08	1.00	1.00	0.07	0.66	Strong	no	no	oocyte/zygote/embryo maturation arrest 18
-NLRP7	chr19	54921508	54968312	alt	0.98	0.15	0.98	0.98	0.09	0.56	Strong	no	no	hydatidiform mole, recurrent, 1
-DHX16	chr6	30651118	30675006	alt	1.00	0.13	1.00	1.00	0.15	0.80	Strong	no	no	neuromuscular disease and ocular or auditory anomalies with or without seizures
-GABBR1	chr6	29553628	29635976	alt	1.00	0.17	1.00	1.00	0.16	0.89	Strong	no	no	neurodevelopmental disorder with language delay and variable cognitive abnormalities
-PSMB9	chr6	32842135	32861851	alt	1.00	0.21	1.00	1.00	0.16	0.79	Strong	no	no	proteasome-associated autoinflammatory syndrome 6
-TUBB	chr6	30715434	30727538	alt	1.00	0.15	1.00	1.00	0.16	0.85	Definitive	no	no	TUBB3-related tubulinopathy; complex cortical dysplasia with other brain malformations 6; skin creases, congenital symmetric circumferential, 1
-VPS52	chr6	33248271	33274047	alt	1.00	0.21	1.00	1.00	0.18	0.97	Moderate	no	no	complex neurodevelopmental disorder with or without congenital anomalies
-ABHD16A	chr6	31684954	31705356	alt	0.99	0.16	0.99	0.99	0.19	0.81	Strong	no	no	spastic paraplegia 86, autosomal recessive
-C2	chr6	31895784	31947672	alt	1.00	0.25	1.00	1.00	0.19	0.91	Strong	no	yes	complement component 2 deficiency
-MPIG6B	chr6	31716593	31728714	alt	1.00	0.27	1.00	1.00	0.20	0.94	Definitive	no	no	thrombocytopenia, anemia, and myelofibrosis
-TAP1	chr6	32843208	32855816	alt	1.00	0.22	1.00	1.00	0.21	0.86	Definitive	no	no	MHC class I deficiency; MHC class I deficiency 1
-VARS1	chr6	31775517	31797752	alt	0.99	0.22	0.99	0.99	0.21	0.96	Definitive	no	no	neurodevelopmental disorder with microcephaly, seizures, and cortical atrophy
-EHMT2	chr6	31877758	31899687	alt	1.00	0.23	1.00	1.00	0.22	0.95	Moderate	no	yes	neurodevelopmental disorder
-NDUFA6	chr22	42083525	42092884	alt+novel	0.97	0.20	0.97	0.58	0.22	0.97	Strong	no	no	mitochondrial complex I deficiency, nuclear type 33; mitochondrial disease
-PSMB8	chr6	32838716	32846679	alt	1.00	0.29	1.00	1.00	0.22	0.84	Definitive	no	no	proteasome-associated autoinflammatory syndrome 1; proteosome-associated autoinflammatory syndrome
-ZFP57	chr6	29670482	29683155	alt	1.00	0.24	1.00	1.00	0.22	0.94	Definitive	no	no	diabetes mellitus, transient neonatal, 1; transient neonatal diabetes mellitus
-SLC39A7	chr6	33198444	33206439	alt	1.00	0.23	1.00	1.00	0.23	1.00	Strong	no	no	agammaglobulinemia 9, autosomal recessive
-COL11A2	chr6	33160680	33194499	alt	1.00	0.28	1.00	1.00	0.24	0.95	Definitive	no	no	autosomal dominant nonsyndromic hearing loss 13; autosomal recessive nonsyndromic hearing loss 53; nonsyndromic genetic hearing loss; otospondylomegaepiphyseal dysplasia; otospondylomegaepiphyseal dysplasia, autosomal dominant; otospondylomegaepiphyseal dysplasia, autosomal recessive
-VARS2	chr6	30912204	30928459	alt	1.00	0.22	1.00	1.00	0.24	1.00	Definitive	no	no	combined oxidative phosphorylation defect type 20; mitochondrial disease
-CFB	chr6	31946247	31952084	alt	1.00	0.29	1.00	1.00	0.25	0.91	Strong	no	yes	atypical hemolytic-uremic syndrome with B factor anomaly; complement factor b deficiency
-NEU1	chr6	31855658	31864905	alt	1.00	0.22	1.00	1.00	0.25	0.73	Definitive	no	no	sialidosis; sialidosis type 2
-BDP1	chr5	71453650	71569820	alt	1.00	0.29	0.57	1.00	0.27	1.00	Moderate	no	no	nonsyndromic genetic hearing loss
-TNXB	chr6	32039152	32117334	alt	1.00	0.23	1.00	1.00	0.27	0.99	Definitive	no	yes	Ehlers-Danlos syndrome; Ehlers-Danlos syndrome due to tenascin-X deficiency
-CYP21A2	chr6	32036326	32043644	alt	0.90	0.27	0.90	0.90	0.28	0.91	Definitive	no	yes	classic congenital adrenal hyperplasia due to 21-hydroxylase deficiency
-HSPA1L	chr6	31807618	31817283	alt	1.00	0.21	1.00	1.00	0.28	0.98	Moderate	no	no	inflammatory bowel disease
-CSNK2B	chr6	31663226	31672343	alt	1.00	0.27	1.00	1.00	0.30	0.90	Definitive	no	no	Poirier-Bienvenu neurodevelopmental syndrome
-TAP2	chr6	32819832	32840770	alt	1.00	0.23	1.00	1.00	0.30	0.92	Definitive	no	no	MHC class I deficiency; MHC class I deficiency 1
-MSH5	chr6	31737676	31764676	alt	0.98	0.32	0.98	0.98	0.31	0.96	Strong	no	no	premature ovarian failure 13; spermatogenic failure 74
-PRPF31	chr19	54113409	54133719	alt	1.00	0.33	1.00	1.00	0.31	0.73	Definitive	no	no	PRPF31-related retinopathy; retinitis pigmentosa 11
-CNOT3	chr19	54135748	54157681	alt	1.00	0.29	1.00	1.00	0.32	0.64	Definitive	no	no	complex neurodevelopmental disorder; intellectual developmental disorder with speech delay, autism, and dysmorphic facies
-C4B	chr6	32012794	32037418	alt	1.00	0.34	1.00	1.00	0.33	0.95	Strong	no	yes	complement component 4b deficiency
-GREM1	chr15	32716003	32747106	alt+novel	1.00	0.61	0.56	0.46	0.33	1.00	Definitive	no	no	hereditary intestinal polyposis; hereditary mixed polyposis syndrome; polyposis syndrome, hereditary mixed, 1
-GRK1	chr13	113665218	113739736	alt+fix	1.00	0.95	0.31	1.00	0.33	1.00	Definitive	no	no	Oguchi disease; Oguchi disease-2
-TAPBP	chr6	33297693	33316387	alt	1.00	0.37	1.00	1.00	0.33	1.00	Moderate	no	no	MHC class I deficiency; MHC class I deficiency 1
-TIMM22	chr17	995128	1005671	alt	1.00	0.35	1.00	1.00	0.35	1.00	Moderate	no	no	mitochondrial disease
-MBOAT7	chr19	54171411	54191882	alt	0.99	0.38	0.99	0.99	0.36	0.72	Definitive	no	no	complex neurodevelopmental disorder; intellectual developmental disorder, autosomal recessive 57
-PLEKHM1	chr17	45433899	45492749	alt	0.97	0.55	0.97	0.97	0.38	0.99	Strong	no	no	autosomal recessive osteopetrosis 6; osteopetrosis, autosomal dominant 3
-IARS1	chr9	92208206	92295854	fix	0.98	0.98	0.49	0.98	0.39	0.98	Strong	no	no	growth retardation, intellectual developmental disorder, hypotonia, and hepatopathy
-SRC	chr20	37342684	37408050	fix	1.00	1.00	0.46	1.00	0.40	1.00	Strong	no	no	thrombocytopenia 6
-MED22	chr9	133336311	133350131	fix	1.00	1.00	0.42	1.00	0.41	1.00	Moderate	no	no	complex neurodevelopmental disorder
-RNH1	chr11	492511	509300	alt	1.00	0.52	1.00	1.00	0.41	1.00	Strong	no	no	encephalitis, acute, infection-induced, susceptibility to, 12
-TFE3	chrX	49026725	49045410	novel	1.00	1.00	1.00	0.48	0.41	1.00	Definitive	no	yes	X-linked syndromic complex neurodevelopmental disorder; complex neurodevelopmental disorder; intellectual developmental disorder, X-linked, syndromic, with pigmentary mosaicism and coarse facies
-WNT3	chr17	46760505	46835154	alt	1.00	0.44	1.00	1.00	0.41	1.00	Definitive	no	no	tetraamelia syndrome 1
-COL18A1	chr21	45403164	45515720	fix	0.99	0.99	0.47	0.99	0.42	0.99	Definitive	no	no	Knobloch syndrome; Knobloch syndrome 1
-NSF	chr17	46588668	46759464	alt	0.73	0.42	0.73	0.73	0.42	1.00	Moderate	no	no	developmental and epileptic encephalopathy 96
-NSMCE3	chr15	29262988	29271822	alt	1.00	0.65	0.67	1.00	0.42	1.00	Moderate	no	no	lung disease, immunodeficiency, and chromosome breakage syndrome;
-ORAI1	chr12	121624549	121644677	fix	0.99	0.98	0.41	0.99	0.42	0.98	Definitive	no	no	combined immunodeficiency due to ORAI1 deficiency; myopathy, tubular aggregate, 2; tubular aggregate myopathy
-TEP1	chr14	20363666	20415501	fix	1.00	1.00	0.48	1.00	0.42	1.00	Moderate	no	no	cerebral palsy
-ADGRL1	chr19	14145742	14208187	fix	1.00	1.00	0.52	1.00	0.43	1.00	Definitive	no	no	complex neurodevelopmental disorder; developmental delay, behavioral abnormalities, and neuropsychiatric disorders
-COL3A1	chr2	188972372	189014746	fix	1.00	1.00	0.47	1.00	0.44	1.00	Definitive	yes	no	Ehlers-Danlos syndrome, vascular type; autosomal dominant Ehlers-Danlos syndrome, vascular type; polymicrogyria with or without vascular-type Ehlers-Danlos syndrome
-OCLN	chr5	69490291	69560104	alt	0.90	0.54	0.56	0.90	0.44	1.00	Definitive	no	yes	pseudo-TORCH syndrome 1
-SCG5	chr15	32639675	32699098	alt+novel	1.00	0.69	0.66	0.65	0.44	1.00	Definitive	no	no	hereditary mixed polyposis syndrome
-C4A	chr6	31980056	32004681	alt	1.00	0.33	1.00	1.00	0.45	0.99	Strong	no	yes	complement component 4a deficiency; systemic lupus erythematosus related to C4A
-F13B	chr1	197036740	197069260	novel	1.00	1.00	1.00	0.47	0.45	1.00	Definitive	no	yes	factor XIII, b subunit, deficiency of
-IRF9	chr14	24159264	24168565	fix	1.00	1.00	0.51	1.00	0.45	1.00	Moderate	no	no	immunodeficiency 65, susceptibility to viral infections
-NOP10	chr15	34339718	34345136	novel	0.99	0.99	0.99	0.47	0.45	0.99	Strong	no	no	dyskeratosis congenita, autosomal recessive 1; pulmonary fibrosis and/or bone marrow failure syndrome, telomere-related, 9; telomere syndrome
-NRL	chr14	24076661	24117010	fix	0.96	0.96	0.47	0.96	0.45	0.96	Definitive	no	no	enhanced S-cone syndrome; retinitis pigmentosa 27
-OTUD7A	chr15	31473397	31872789	alt+novel	1.00	0.62	0.70	1.00	0.45	1.00	Moderate	no	no	neurodevelopmental disorder with hypotonia and seizures
-PCGF2	chr17	38731897	38751817	alt	1.00	0.54	1.00	1.00	0.45	1.00	Definitive	no	no	turnpenny-fry syndrome
-SERPINA6	chr14	94302247	94325389	alt	1.00	0.50	1.00	1.00	0.45	1.00	Strong	no	no	corticosteroid-binding globulin deficiency
-SMARCB1	chr22	23784930	23840009	alt	1.00	0.50	1.00	1.00	0.45	1.00	Definitive	no	no	Coffin-Siris syndrome; SMARCB1-related schwannomatosis; intellectual disability, autosomal dominant 15; rhabdoid tumor predisposition syndrome 1
-SURF1	chr9	133349757	133358676	fix	1.00	1.00	0.48	1.00	0.45	1.00	Definitive	no	no	Charcot-Marie-Tooth disease type 4K; Leigh syndrome; mitochondrial complex IV deficiency, nuclear type 1; mitochondrial disease
-ZAP70	chr2	97711575	97741862	fix	1.00	1.00	0.51	1.00	0.45	1.00	Definitive	no	yes	autoimmune disease, multisystem, infantile-onset, 2; combined immunodeficiency due to ZAP70 deficiency
-ALMS1	chr2	73383757	73627166	fix	1.00	1.00	0.41	1.00	0.46	1.00	Definitive	no	no	Alstrom syndrome
-B3GALNT2	chr1	235445189	235506452	novel	1.00	1.00	1.00	0.50	0.46	1.00	Definitive	no	yes	muscular dystrophy-dystroglycanopathy (congenital with brain and eye anomalies), type a, 11
-CACNA2D4	chr12	1789962	1920666	fix	1.00	1.00	0.41	1.00	0.46	1.00	Definitive	no	no	CACNA2D4-related retinopathy; retinal cone dystrophy 4
-CC2D1A	chr19	13904200	13932879	fix	0.99	0.99	0.53	0.99	0.46	0.99	Definitive	no	no	complex neurodevelopmental disorder; intellectual developmental disorder, autosomal recessive 3
-GLIS2	chr16	4312760	4341597	alt	1.00	0.52	1.00	1.00	0.46	1.00	Strong	no	no	nephronophthisis 7
-HRAS	chr11	530241	539321	alt	1.00	0.50	1.00	1.00	0.46	1.00	Definitive	no	no	Costello syndrome; rhabdomyosarcoma
-OTUD5	chrX	48920023	48960386	novel	1.00	1.00	1.00	0.36	0.46	1.00	Strong	no	yes	multiple congenital anomalies-neurodevelopmental syndrome, X-linked; multiple congenital anomalies/dysmorphic syndrome
-PEX5	chr12	7186684	7220574	fix	0.98	0.98	0.46	0.98	0.46	0.98	Definitive	no	no	peroxisome biogenesis disorder; peroxisome biogenesis disorder 2A (Zellweger); peroxisome biogenesis disorder 2B; rhizomelic chondrodysplasia punctata type 5
-REC8	chr14	24169852	24182257	fix	1.00	1.00	0.60	1.00	0.46	1.00	Moderate	no	no	primary ovarian failure
-RPL3L	chr16	1941973	1959606	fix	1.00	1.00	0.61	1.00	0.46	1.00	Strong	no	no	cardiomyopathy, dilated, 2D
-SDCCAG8	chr1	243254033	243502091	alt	1.00	0.37	1.00	1.00	0.46	1.00	Definitive	no	no	Bardet-Biedl syndrome 16; Senior-Loken syndrome 7; ciliopathy
-SMN2	chr5	70047637	70080522	alt	1.00	0.54	0.63	1.00	0.46	1.00	Moderate	no	no	spinal muscular atrophy, type III
-ACTN4	chr19	38645648	38733589	fix	1.00	1.00	0.50	1.00	0.47	1.00	Strong	no	yes	focal segmental glomerulosclerosis 1
-DLL1	chr6	170280205	170308565	alt	1.00	0.46	1.00	1.00	0.47	1.00	Definitive	no	no	neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures
-GAA	chr17	80099555	80121881	fix	1.00	1.00	0.51	1.00	0.47	1.00	Definitive	yes	no	glycogen storage disease II
-LDHA	chr11	18392559	18410425	fix	1.00	1.00	0.47	1.00	0.47	1.00	Strong	no	yes	glycogen storage disease due to lactate dehydrogenase M-subunit deficiency
-MAGEL2	chr15	23641548	23649867	fix	1.00	1.00	0.48	1.00	0.47	1.00	Definitive	no	yes	Schaaf-Yang syndrome
-PADI3	chr1	17247097	17286233	fix	1.00	1.00	0.51	1.00	0.47	1.00	Strong	no	no	uncombable hair syndrome 1
-PADI6	chr1	17370195	17403699	fix	1.00	1.00	0.47	1.00	0.47	1.00	Strong	no	no	preimplantation embryonic lethality 2
-PQBP1	chrX	48888196	48905143	novel	0.97	0.97	0.97	0.45	0.47	0.97	Definitive	no	yes	Renpenning syndrome
-STING1	chr5	139473532	139484935	fix	1.00	1.00	0.43	1.00	0.47	1.00	Strong	no	no	STING-associated vasculopathy with onset in infancy
-WDR73	chr15	84637284	84656343	fix	1.00	0.99	0.47	1.00	0.47	0.99	Strong	no	yes	Galloway-Mowat syndrome 1
-AKT3	chr1	243486232	243853079	alt	1.00	0.55	1.00	1.00	0.48	1.00	Definitive	no	no	megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 1; megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 2; overgrowth syndrome and/or cerebral malformations due to abnormalities in MTOR pathway genes
-CCDC40	chr17	80034631	80102613	fix	1.00	1.00	0.50	1.00	0.48	1.00	Definitive	no	no	primary ciliary dyskinesia 15
-EEF1B2	chr2	206157584	206164928	novel	1.00	1.00	1.00	0.46	0.48	1.00	Strong	no	no	neurodevelopmental disorder
-GON7	chr14	93200893	93209065	alt	0.99	0.47	0.99	0.99	0.48	0.99	Strong	no	no	Galloway-Mowat syndrome 9
-HERC2	chr15	28109039	28324179	alt	1.00	0.68	0.61	1.00	0.48	1.00	Strong	no	no	developmental delay with autism spectrum disorder and gait instability
-IL27RA	chr19	14029761	14055218	fix	0.98	0.98	0.46	0.98	0.48	0.98	Moderate	no	no	Epstein-Barr virus infection
-KAT6B	chr10	74822926	75034624	fix	1.00	1.00	0.55	1.00	0.48	1.00	Definitive	no	no	KAT6B-related multiple congenital anomalies syndrome; blepharophimosis - intellectual disability syndrome, SBBYS type; genitopatellar syndrome
-MARVELD2	chr5	69413064	69446330	alt	1.00	0.75	0.69	1.00	0.48	1.00	Definitive	no	no	autosomal recessive nonsyndromic hearing loss 49; nonsyndromic genetic hearing loss
-PRPF8	chr17	1648628	1686867	alt	0.99	0.48	0.99	0.99	0.48	0.99	Definitive	no	no	PRPF8-related retinopathy; neurodevelopmental disorder; retinitis pigmentosa 13
-SEMA7A	chr15	74407288	74435958	fix	1.00	1.00	0.59	1.00	0.48	1.00	Moderate	no	no	cholestasis, progressive familial intrahepatic, 11
-SLC16A1	chr1	112909846	112959593	fix	1.00	1.00	0.48	1.00	0.48	1.00	Definitive	no	no	exercise-induced hyperinsulinism; ketoacidosis due to monocarboxylate transporter-1 deficiency
-SLC35A2	chrX	48901179	48913958	novel	1.00	1.00	1.00	0.44	0.48	1.00	Definitive	no	yes	SLC35A2-congenital disorder of glycosylation; X-linked complex neurodevelopmental disorder
-STRA6	chr15	74177465	74214267	fix	1.00	1.00	0.47	1.00	0.48	1.00	Definitive	no	no	microphthalmia, syndromic 9
-YWHAE	chr17	1342274	1402222	alt	1.00	0.44	1.00	1.00	0.48	1.00	Strong	no	no	neurodevelopmental disorder
-AAAS	chr12	53305455	53326864	fix	1.00	1.00	0.54	1.00	0.49	1.00	Definitive	no	no	triple-A syndrome
-CHRNB1	chr17	7443060	7459710	fix	0.99	0.99	0.54	0.99	0.49	0.99	Definitive	no	no	congenital myasthenic syndrome 2A; congenital myasthenic syndrome 2C
-CLN8	chr8	1753777	1803711	alt	1.00	0.43	1.00	1.00	0.49	1.00	Definitive	no	no	neuronal ceroid lipofuscinosis; neuronal ceroid lipofuscinosis 8; neuronal ceroid lipofuscinosis 8 northern epilepsy variant
-DLG5	chr10	77788790	77928755	alt	1.00	0.47	1.00	1.00	0.49	1.00	Strong	no	no	Yuksel-Vogel-Bauer syndrome
-DSCAM	chr21	40008998	40849158	fix	1.00	1.00	0.48	1.00	0.49	1.00	Strong	no	no	autism; autism spectrum disorder
-EIF4A3	chr17	80132368	80149151	fix	1.00	1.00	0.56	1.00	0.49	1.00	Definitive	no	no	Richieri Costa-Pereira syndrome
-FAN1	chr15	30888558	30945108	alt+novel	1.00	0.55	0.62	1.00	0.49	1.00	Definitive	no	yes	karyomegalic interstitial nephritis
-HNRNPR	chr1	23301770	23346336	novel	1.00	1.00	1.00	0.51	0.49	1.00	Definitive	no	no	neurodevelopmental disorder with dysmorphic facies and skeletal and brain abnormalities; syndromic intellectual disability
-HYOU1	chr11	119042187	119059227	fix	1.00	1.00	0.46	1.00	0.49	1.00	Strong	no	no	granulocytopenia with immunoglobulin abnormality
-IRF7	chr11	610552	617983	alt	1.00	0.50	1.00	1.00	0.49	1.00	Strong	no	no	immunodeficiency 39
-NSDHL	chrX	152828966	152871729	novel	1.00	1.00	1.00	0.35	0.49	1.00	Definitive	no	yes	CHILD syndrome; CK syndrome
-PIGW	chr17	36532986	36541310	alt	1.00	0.43	1.00	1.00	0.49	1.00	Strong	no	no	hyperphosphatasia with intellectual disability syndrome 5
-PKLR	chr1	155287292	155303438	alt	0.99	0.51	0.99	0.99	0.49	0.99	Definitive	no	no	pyruvate kinase deficiency of red cells
-PTEN	chr10	87861624	87973930	fix	1.00	1.00	0.50	1.00	0.49	1.00	Definitive	yes	yes	Cowden syndrome 1; Lhermitte-Duclos disease; PTEN hamartoma tumor syndrome; leiomyosarcoma; macrocephaly-autism syndrome; renal cell carcinoma
+NLRP7	chr19	54921508	54968312	alt	0.981	0.090	0.981	0.981	0.097	0.576	Strong	no	no	hydatidiform mole, recurrent, 1
+GP6	chr19	55011704	55040264	alt	0.993	0.108	0.992	0.993	0.101	0.580	Definitive	no	no	platelet-type bleeding disorder 11
+NLRP2	chr19	54951129	55003142	alt	0.992	0.102	0.992	0.992	0.107	0.616	Strong	no	no	oocyte/zygote/embryo maturation arrest 18
+TUBB	chr6	30715434	30727538	alt	1.000	0.132	1.000	1.000	0.151	0.759	Definitive	no	no	TUBB3-related tubulinopathy; complex cortical dysplasia with other brain malformations 6; skin creases, congenital symmetric circumferential, 1
+TAP1	chr6	32843208	32855816	alt	1.000	0.170	1.000	1.000	0.167	0.827	Definitive	no	no	MHC class I deficiency; MHC class I deficiency 1
+ABHD16A	chr6	31684954	31705356	alt	0.986	0.180	0.986	0.986	0.177	0.904	Strong	no	no	spastic paraplegia 86, autosomal recessive
+SLC39A7	chr6	33198444	33206439	alt	1.000	0.197	1.000	1.000	0.180	1.000	Strong	no	no	agammaglobulinemia 9, autosomal recessive
+DHX16	chr6	30651118	30675006	alt	0.991	0.182	0.991	0.991	0.181	0.781	Strong	no	no	neuromuscular disease and ocular or auditory anomalies with or without seizures
+PSMB8	chr6	32838716	32846679	alt	1.000	0.178	1.000	1.000	0.181	0.839	Definitive	no	no	proteasome-associated autoinflammatory syndrome 1; proteosome-associated autoinflammatory syndrome
+PSMB9	chr6	32842135	32861851	alt	1.000	0.162	1.000	1.000	0.181	0.813	Strong	no	no	proteasome-associated autoinflammatory syndrome 6
+NEU1	chr6	31855658	31864905	alt	0.998	0.176	0.998	0.998	0.186	0.793	Definitive	no	no	sialidosis; sialidosis type 2
+VARS1	chr6	31775517	31797752	alt	0.998	0.178	0.998	0.998	0.188	0.969	Definitive	no	no	neurodevelopmental disorder with microcephaly, seizures, and cortical atrophy
+NDUFA6	chr22	42083525	42092884	alt+novel	0.962	0.225	0.962	0.606	0.202	0.962	Strong	no	no	mitochondrial complex I deficiency, nuclear type 33; mitochondrial disease
+VPS52	chr6	33248271	33274047	alt	1.000	0.203	1.000	1.000	0.212	0.964	Moderate	no	no	complex neurodevelopmental disorder with or without congenital anomalies
+GABBR1	chr6	29553628	29635976	alt	1.000	0.204	1.000	1.000	0.214	0.917	Strong	no	no	neurodevelopmental disorder with language delay and variable cognitive abnormalities
+MPIG6B	chr6	31716593	31728714	alt	0.999	0.217	0.999	0.999	0.215	0.884	Definitive	no	no	thrombocytopenia, anemia, and myelofibrosis
+EHMT2	chr6	31877758	31899687	alt	0.999	0.198	0.999	0.999	0.219	0.925	Moderate	no	yes	neurodevelopmental disorder
+CFB	chr6	31943649	31954084	alt	1.000	0.233	1.000	1.000	0.230	0.923	Strong	no	yes	atypical hemolytic-uremic syndrome with B factor anomaly; complement factor b deficiency
+TAP2	chr6	32819832	32840770	alt	1.000	0.226	1.000	1.000	0.250	0.893	Definitive	no	no	MHC class I deficiency; MHC class I deficiency 1
+C2	chr6	31895784	31947672	alt	0.992	0.231	0.992	0.992	0.255	0.928	Strong	no	yes	complement component 2 deficiency
+ZFP57	chr6	29670482	29683155	alt	0.999	0.289	0.999	0.999	0.271	0.932	Definitive	no	no	diabetes mellitus, transient neonatal, 1; transient neonatal diabetes mellitus
+MSH5	chr6	31737676	31764676	alt	0.995	0.267	0.995	0.995	0.275	0.969	Strong	no	no	premature ovarian failure 13; spermatogenic failure 74
+COL11A2	chr6	33160680	33194499	alt	0.999	0.293	0.999	0.999	0.276	0.932	Definitive	no	no	autosomal dominant nonsyndromic hearing loss 13; autosomal recessive nonsyndromic hearing loss 53; nonsyndromic genetic hearing loss; otospondylomegaepiphyseal dysplasia; otospondylomegaepiphyseal dysplasia, autosomal dominant; otospondylomegaepiphyseal dysplasia, autosomal recessive
+CSNK2B	chr6	31663226	31672343	alt	1.000	0.284	1.000	1.000	0.285	0.912	Definitive	no	no	Poirier-Bienvenu neurodevelopmental syndrome
+TNXB	chr6	32039152	32117334	alt	0.994	0.289	0.994	0.994	0.285	0.973	Definitive	no	yes	Ehlers-Danlos syndrome; Ehlers-Danlos syndrome due to tenascin-X deficiency
+BDP1	chr5	71453650	71569820	alt	0.994	0.341	0.601	0.994	0.286	0.994	Moderate	no	no	nonsyndromic genetic hearing loss
+GREM1	chr15	32716003	32747106	alt+novel	1.000	0.580	0.592	0.501	0.294	1.000	Definitive	no	no	hereditary intestinal polyposis; hereditary mixed polyposis syndrome; polyposis syndrome, hereditary mixed, 1
+VARS2	chr6	30912204	30928459	alt	0.999	0.303	0.999	0.999	0.296	0.999	Definitive	no	no	combined oxidative phosphorylation defect type 20; mitochondrial disease
+CYP21A2	chr6	32036326	32043644	alt	0.920	0.330	0.920	0.920	0.313	0.948	Definitive	no	yes	classic congenital adrenal hyperplasia due to 21-hydroxylase deficiency
+HSPA1L	chr6	31807618	31817283	alt	0.999	0.303	0.998	0.999	0.322	0.992	Moderate	no	no	inflammatory bowel disease
+TIMM22	chr17	995128	1005671	alt	1.000	0.340	1.000	1.000	0.324	1.000	Moderate	no	no	mitochondrial disease
+PRPF31	chr19	54113409	54133719	alt	0.994	0.345	0.994	0.994	0.344	0.677	Definitive	no	no	PRPF31-related retinopathy; retinitis pigmentosa 11
+C4A	chr6	31980056	32004681	alt	1.000	0.359	1.000	1.000	0.347	0.958	Strong	no	yes	complement component 4a deficiency; systemic lupus erythematosus related to C4A
+C4B	chr6	32012794	32037418	alt	1.000	0.372	1.000	1.000	0.353	0.974	Strong	no	yes	complement component 4b deficiency
+TAPBP	chr6	33297693	33316387	alt	0.995	0.369	0.995	0.995	0.354	0.995	Moderate	no	no	MHC class I deficiency; MHC class I deficiency 1
+MBOAT7	chr19	54171411	54191882	alt	0.995	0.354	0.995	0.995	0.356	0.713	Definitive	no	no	complex neurodevelopmental disorder; intellectual developmental disorder, autosomal recessive 57
+NSF	chr17	46588668	46759464	alt	0.813	0.381	0.813	0.813	0.394	0.998	Moderate	no	no	developmental and epileptic encephalopathy 96
+CNOT3	chr19	54135748	54157681	alt	1.000	0.389	1.000	1.000	0.412	0.705	Definitive	no	no	complex neurodevelopmental disorder; intellectual developmental disorder with speech delay, autism, and dysmorphic facies
+GRK1	chr13	113665218	113739736	alt+fix	1.000	0.898	0.520	1.000	0.418	1.000	Definitive	no	no	Oguchi disease; Oguchi disease-2
+SMN2	chr5	70047637	70080522	alt	0.997	0.531	0.588	0.997	0.421	0.997	Moderate	no	no	spinal muscular atrophy, type III
+PLEKHM1	chr17	45433899	45492749	alt	0.997	0.444	0.997	0.997	0.428	0.998	Strong	no	no	autosomal recessive osteopetrosis 6; osteopetrosis, autosomal dominant 3
+OCLN	chr5	69490291	69560104	alt	0.904	0.569	0.566	0.904	0.449	0.992	Definitive	no	yes	pseudo-TORCH syndrome 1
+WNT3	chr17	46760505	46835154	alt	1.000	0.454	1.000	1.000	0.450	1.000	Definitive	no	no	tetraamelia syndrome 1
+TFE3	chrX	49026725	49045410	novel	0.995	0.995	0.995	0.461	0.464	0.995	Definitive	no	yes	X-linked syndromic complex neurodevelopmental disorder; complex neurodevelopmental disorder; intellectual developmental disorder, X-linked, syndromic, with pigmentary mosaicism and coarse facies
+NSDHL	chrX	152828966	152871729	novel	0.992	0.992	0.992	0.493	0.466	0.992	Definitive	no	yes	CHILD syndrome; CK syndrome
+TTC5	chr14	20254557	20307960	fix	0.977	0.977	0.475	0.977	0.466	0.977	Strong	no	no	neurodevelopmental disorder with cerebral atrophy and variable facial dysmorphism
+LRP6	chr12	12114024	12269044	fix	0.997	0.997	0.485	0.997	0.468	0.997	Definitive	no	no	tooth agenesis; tooth agenesis, selective, 7
+GFER	chr16	1982192	1989749	fix	1.000	1.000	0.485	1.000	0.469	1.000	Definitive	no	no	congenital cataract-progressive muscular hypotonia-hearing loss-developmental delay syndrome; mitochondrial disease
+GON7	chr14	93200893	93209065	alt	0.997	0.484	0.997	0.997	0.469	0.997	Strong	no	no	Galloway-Mowat syndrome 9
+PKLR	chr1	155287292	155303438	alt	0.987	0.496	0.987	0.987	0.472	0.987	Definitive	no	no	pyruvate kinase deficiency of red cells
+WEE2	chr7	141706352	141733271	alt	0.999	0.488	0.999	0.999	0.472	0.999	Definitive	no	no	oocyte maturation defect 5
+COL18A1	chr21	45403164	45515720	fix	0.995	0.995	0.486	0.995	0.473	0.995	Definitive	no	no	Knobloch syndrome; Knobloch syndrome 1
+SP7	chr12	53324574	53347315	fix	0.997	0.997	0.492	0.997	0.473	0.997	Strong	no	no	osteogenesis imperfecta type 12
+APOB	chr2	20999428	21046073	fix	0.999	0.999	0.487	0.999	0.474	0.999	Definitive	yes	no	familial hypobetalipoproteinemia 1; hypercholesterolemia, familial, 2
+BRSK2	chr11	1387898	1464689	fix	1.000	1.000	0.494	1.000	0.475	1.000	Definitive	no	no	complex neurodevelopmental disorder; neurodevelopmental disorder
+PCK2	chr14	24092052	24112598	fix	0.953	0.953	0.493	0.952	0.475	0.953	Moderate	no	no	peripheral neuropathy
+ADGRL1	chr19	14145742	14208187	fix	0.999	0.999	0.478	0.999	0.476	0.999	Definitive	no	no	complex neurodevelopmental disorder; developmental delay, behavioral abnormalities, and neuropsychiatric disorders
+CCDC40	chr17	80034631	80102613	fix	1.000	1.000	0.501	1.000	0.476	1.000	Definitive	no	no	primary ciliary dyskinesia 15
+DLL1	chr6	170280205	170308565	alt	1.000	0.492	1.000	1.000	0.476	1.000	Definitive	no	no	neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures
+TEP1	chr14	20363666	20415501	fix	0.997	0.997	0.474	0.997	0.476	0.997	Moderate	no	no	cerebral palsy
+VPS53	chr17	506502	723717	fix	0.991	0.992	0.512	0.990	0.476	0.992	Definitive	no	no	pontocerebellar hypoplasia type 2E; pontocerebellar hypoplasia, type 13
+NDUFS1	chr2	206112816	206161509	novel	0.997	0.997	0.997	0.490	0.477	0.997	Definitive	no	no	Leigh syndrome; mitochondrial complex I deficiency, nuclear type 5; mitochondrial disease
+C1R	chr12	7078213	7094540	fix	1.000	1.000	0.465	1.000	0.478	1.000	Definitive	no	no	Ehlers-Danlos syndrome, periodontal type 1; systemic lupus erythematosus
+TPRKB	chr2	73727103	73739400	fix	0.994	0.994	0.483	0.994	0.478	0.994	Strong	no	no	Galloway-Mowat syndrome 5
+HRAS	chr11	530241	539321	alt	1.000	0.475	1.000	1.000	0.479	1.000	Definitive	no	no	Costello syndrome; rhabdomyosarcoma
+PQBP1	chrX	48888196	48905143	novel	0.996	0.996	0.996	0.502	0.480	0.996	Definitive	no	yes	Renpenning syndrome
+SLC35A2	chrX	48901179	48913958	novel	1.000	1.000	1.000	0.493	0.480	1.000	Definitive	no	yes	SLC35A2-congenital disorder of glycosylation; X-linked complex neurodevelopmental disorder
+ACTG1	chr17	81507412	81525847	fix	0.998	0.998	0.478	0.998	0.481	0.998	Definitive	no	no	Baraitser-winter syndrome 2; autosomal dominant nonsyndromic hearing loss 20; nonsyndromic genetic hearing loss
+SERPINA6	chr14	94302247	94325389	alt	1.000	0.507	1.000	1.000	0.481	1.000	Strong	no	no	corticosteroid-binding globulin deficiency
+UNC79	chr14	93331218	93709876	alt	0.992	0.483	0.992	0.992	0.481	0.992	Strong	no	no	complex neurodevelopmental disorder; neurodevelopmental disorder
+HERC2	chr15	28109039	28324179	alt	0.982	0.665	0.596	0.982	0.482	0.987	Strong	no	no	developmental delay with autism spectrum disorder and gait instability
+SURF1	chr9	133349757	133358676	fix	1.000	1.000	0.493	1.000	0.482	1.000	Definitive	no	no	Charcot-Marie-Tooth disease type 4K; Leigh syndrome; mitochondrial complex IV deficiency, nuclear type 1; mitochondrial disease
+TINF2	chr14	24237642	24244674	fix	1.000	1.000	0.481	1.000	0.482	1.000	Definitive	no	no	Revesz syndrome; dyskeratosis congenita, autosomal dominant 3; pulmonary fibrosis
+HYOU1	chr11	119042187	119059227	fix	0.998	0.998	0.465	0.998	0.483	0.998	Strong	no	no	granulocytopenia with immunoglobulin abnormality
+RNH1	chr11	492511	509300	alt	0.995	0.511	0.995	0.995	0.483	0.995	Strong	no	no	encephalitis, acute, infection-induced, susceptibility to, 12
+XYLT1	chr16	17099768	17472960	fix	0.999	0.999	0.498	0.999	0.483	0.999	Strong	no	no	Desbuquois dysplasia 2
+F13B	chr1	197036740	197069260	novel	1.000	1.000	1.000	0.491	0.484	1.000	Definitive	no	yes	factor XIII, b subunit, deficiency of
+NSMCE3	chr15	29262988	29271822	alt	1.000	0.614	0.605	1.000	0.484	1.000	Moderate	no	no	lung disease, immunodeficiency, and chromosome breakage syndrome;
+SARS2	chr19	38913265	38932763	fix	0.993	0.990	0.512	0.992	0.484	0.990	Definitive	no	yes	hyperuricemia-pulmonary hypertension-renal failure-alkalosis syndrome; mitochondrial disease
+ZNHIT3	chr17	36484628	36501310	alt	0.999	0.489	0.999	0.999	0.484	0.999	Strong	no	no	PEHO syndrome
+CC2D1A	chr19	13904200	13932879	fix	0.991	0.991	0.490	0.991	0.486	0.991	Definitive	no	no	complex neurodevelopmental disorder; intellectual developmental disorder, autosomal recessive 3
+CHCHD10	chr22	23763833	23769972	alt	1.000	0.505	1.000	1.000	0.486	1.000	Definitive	no	no	autosomal dominant mitochondrial myopathy with exercise intolerance; frontotemporal dementia and/or amyotrophic lateral sclerosis 2; lower motor neuron syndrome with late-adult onset; mitochondrial disease
+FAN1	chr15	30888558	30945108	alt+novel	1.000	0.627	0.636	1.000	0.486	1.000	Definitive	no	yes	karyomegalic interstitial nephritis
+COL3A1	chr2	188972372	189014746	fix	1.000	1.000	0.528	1.000	0.487	1.000	Definitive	yes	no	Ehlers-Danlos syndrome, vascular type; autosomal dominant Ehlers-Danlos syndrome, vascular type; polymicrogyria with or without vascular-type Ehlers-Danlos syndrome
+KAT6B	chr10	74822926	75034624	fix	0.999	0.999	0.500	0.999	0.488	0.999	Definitive	no	no	KAT6B-related multiple congenital anomalies syndrome; blepharophimosis - intellectual disability syndrome, SBBYS type; genitopatellar syndrome
+IARS1	chr9	92208206	92295854	fix	0.961	0.961	0.492	0.961	0.489	0.960	Strong	no	no	growth retardation, intellectual developmental disorder, hypotonia, and hepatopathy
+KCND1	chrX	48959377	48973844	novel	0.994	0.994	0.994	0.504	0.491	0.994	Strong	no	yes	neurodevelopmental disorder
+SCG5	chr15	32639675	32699098	alt+novel	1.000	0.676	0.669	0.692	0.491	1.000	Definitive	no	no	hereditary mixed polyposis syndrome
+TNNI2	chr11	1836980	1843680	fix	1.000	1.000	0.506	1.000	0.491	1.000	Strong	no	no	distal arthrogryposis type 2B1
+EIF3K	chr19	38617081	38638955	fix	0.996	0.996	0.485	0.996	0.492	0.996	Moderate	no	yes	complex neurodevelopmental disorder
+NRL	chr14	24076661	24117010	fix	0.967	0.967	0.479	0.967	0.492	0.968	Definitive	no	no	enhanced S-cone syndrome; retinitis pigmentosa 27
+MED22	chr9	133336311	133350131	fix	0.997	0.997	0.518	0.997	0.493	0.997	Moderate	no	no	complex neurodevelopmental disorder
+SEMA7A	chr15	74407288	74435958	fix	1.000	1.000	0.487	1.000	0.493	1.000	Moderate	no	no	cholestasis, progressive familial intrahepatic, 11
+SMN1	chr5	70923029	70955942	alt	0.996	0.582	0.656	0.996	0.493	0.995	Definitive	no	no	proximal spinal muscular atrophy; spinal muscular atrophy; spinal muscular atrophy, type 1; spinal muscular atrophy, type II; spinal muscular atrophy, type III; spinal muscular atrophy, type IV
+B3GALNT2	chr1	235445189	235506452	novel	0.999	0.999	0.999	0.482	0.494	0.999	Definitive	no	yes	muscular dystrophy-dystroglycanopathy (congenital with brain and eye anomalies), type a, 11
+CARD14	chr17	80167991	80211331	fix	0.999	0.999	0.496	0.999	0.494	0.999	Definitive	no	no	familial pityriasis rubra pilaris; psoriasis 2
+CLN8	chr8	1753777	1803711	alt	1.000	0.508	1.000	1.000	0.494	1.000	Definitive	no	no	neuronal ceroid lipofuscinosis; neuronal ceroid lipofuscinosis 8; neuronal ceroid lipofuscinosis 8 northern epilepsy variant
+GPKOW	chrX	49111406	49125735	novel	1.000	1.000	1.000	0.509	0.494	1.000	Strong	no	yes	holoprosencephaly-hypokinesia-congenital contractures syndrome; syndromic disease
+PADI6	chr1	17370195	17403699	fix	0.997	0.997	0.497	0.997	0.494	0.997	Strong	no	no	preimplantation embryonic lethality 2
+SDCCAG8	chr1	243254033	243502091	alt	0.998	0.528	0.998	0.998	0.494	0.998	Definitive	no	no	Bardet-Biedl syndrome 16; Senior-Loken syndrome 7; ciliopathy
+TBX22	chrX	80012752	80033774	alt	1.000	0.495	1.000	1.000	0.494	1.000	Definitive	no	no	cleft palate with or without ankyloglossia, X-linked
+HPS5	chr11	18276667	18324198	fix	0.999	0.999	0.499	0.999	0.495	0.999	Definitive	no	no	Hermansky-Pudlak syndrome 5
+NDUFB10	chr16	1957537	1963975	fix	1.000	1.000	0.486	1.000	0.495	1.000	Strong	no	no	mitochondrial disease
+VPS11	chr11	119065817	119083972	fix	0.992	0.992	0.476	0.992	0.495	0.991	Definitive	no	yes	VPS11-related neurological disorder; leukodystrophy, hypomyelinating, 12
+ACTN4	chr19	38645648	38733589	fix	0.998	0.998	0.501	0.998	0.496	0.998	Strong	no	yes	focal segmental glomerulosclerosis 1
+CHRNB1	chr17	7443060	7459710	fix	0.992	0.992	0.501	0.992	0.496	0.992	Definitive	no	no	congenital myasthenic syndrome 2A; congenital myasthenic syndrome 2C
+EEF1B2	chr2	206157584	206164928	novel	1.000	1.000	1.000	0.488	0.496	1.000	Strong	no	no	neurodevelopmental disorder
+FAM20C	chr7	190570	262772	alt+fix	1.000	0.926	0.518	1.000	0.496	1.000	Definitive	no	yes	lethal osteosclerotic bone dysplasia
+IL27RA	chr19	14029761	14055218	fix	0.980	0.980	0.502	0.980	0.496	0.980	Moderate	no	no	Epstein-Barr virus infection
+PANK4	chr1	2506536	2528597	alt	1.000	0.496	1.000	1.000	0.496	1.000	Moderate	no	no	cataract 49
+SMARCB1	chr22	23784930	23840009	alt	0.997	0.485	0.997	0.997	0.496	0.997	Definitive	no	no	Coffin-Siris syndrome; SMARCB1-related schwannomatosis; intellectual disability, autosomal dominant 15; rhabdoid tumor predisposition syndrome 1
+YWHAE	chr17	1342274	1402222	alt	0.995	0.509	0.995	0.995	0.496	0.995	Strong	no	no	neurodevelopmental disorder
+CACNA2D4	chr12	1789962	1920666	fix	0.998	0.998	0.525	0.998	0.497	0.998	Definitive	no	no	CACNA2D4-related retinopathy; retinal cone dystrophy 4
+EEF1D	chr8	143577696	143601541	alt	0.998	0.485	0.998	0.998	0.497	0.998	Strong	no	no	neurodevelopmental disorder
+NDE1	chr16	15641266	15736691	alt	0.994	0.492	0.994	0.994	0.497	0.994	Definitive	no	yes	lissencephaly 4; microcephaly with lissencephaly and/or hydranencephaly
+RNF31	chr14	24144682	24162660	fix	0.996	0.996	0.488	0.996	0.497	0.996	Moderate	no	no	immunodeficiency 115 with autoinflammation
+ZAP70	chr2	97711575	97741862	fix	1.000	1.000	0.510	1.000	0.497	1.000	Definitive	no	yes	autoimmune disease, multisystem, infantile-onset, 2; combined immunodeficiency due to ZAP70 deficiency
+DGAT1	chr8	144312583	144328910	fix	1.000	1.000	0.497	1.000	0.498	1.000	Definitive	no	no	congenital diarrhea 7 with exudative enteropathy
+OTUD5	chrX	48920023	48960386	novel	0.995	0.995	0.995	0.495	0.498	0.995	Strong	no	yes	multiple congenital anomalies-neurodevelopmental syndrome, X-linked; multiple congenital anomalies/dysmorphic syndrome
+REC8	chr14	24169852	24182257	fix	1.000	1.000	0.494	1.000	0.498	1.000	Moderate	no	no	primary ovarian failure
+ADAMTS13	chr9	133412357	133461402	fix	0.998	0.998	0.521	0.998	0.499	0.998	Definitive	no	yes	congenital thrombotic thrombocytopenic purpura
+CPSF1	chr8	144391228	144411335	fix	0.999	0.999	0.496	0.999	0.499	0.999	Strong	no	no	myopia 27
+DYNC1I2	chr2	171685408	171752158	novel	0.998	0.998	0.999	0.487	0.499	0.998	Strong	no	no	neurodevelopmental disorder with microcephaly and structural brain anomalies
+PEX5	chr12	7186684	7220574	fix	0.987	0.987	0.474	0.987	0.499	0.988	Definitive	no	no	peroxisome biogenesis disorder; peroxisome biogenesis disorder 2A (Zellweger); peroxisome biogenesis disorder 2B; rhizomelic chondrodysplasia punctata type 5
+IRF9	chr14	24159264	24168565	fix	0.999	0.999	0.481	0.999	0.501	0.999	Moderate	no	no	immunodeficiency 65, susceptibility to viral infections
+PIGW	chr17	36532986	36541310	alt	1.000	0.517	1.000	1.000	0.501	1.000	Strong	no	no	hyperphosphatasia with intellectual disability syndrome 5
+PNP	chr14	20466953	20479089	fix	1.000	1.000	0.491	1.000	0.501	1.000	Definitive	no	no	purine nucleoside phosphorylase deficiency
+POLR2A	chr17	7482365	7516616	fix	0.997	0.997	0.480	0.997	0.501	0.997	Definitive	no	no	neurodevelopmental disorder with hypotonia and variable intellectual and behavioral abnormalities
+DLG5	chr10	77788790	77928755	alt	0.999	0.517	0.999	0.999	0.502	0.999	Strong	no	no	Yuksel-Vogel-Bauer syndrome
+NOP10	chr15	34339718	34345136	novel	0.990	0.990	0.990	0.488	0.502	0.990	Strong	no	no	dyskeratosis congenita, autosomal recessive 1; pulmonary fibrosis and/or bone marrow failure syndrome, telomere-related, 9; telomere syndrome
+PRPF8	chr17	1648628	1686867	alt	0.998	0.511	0.998	0.998	0.502	0.998	Definitive	no	no	PRPF8-related retinopathy; neurodevelopmental disorder; retinitis pigmentosa 13
+CRYGD	chr2	208119606	208126524	novel	0.998	0.998	0.998	0.490	0.503	0.998	Definitive	no	no	cataract 4 multiple types
+DCAF15	chr19	13950491	13963449	fix	1.000	1.000	0.493	1.000	0.503	1.000	Moderate	no	no	Cornelia de Lange syndrome
+DYRK1B	chr19	39823349	39836201	fix	1.000	1.000	0.524	1.000	0.503	1.000	Strong	no	no	abdominal obesity-metabolic syndrome 3
+RPL3L	chr16	1941973	1959606	fix	1.000	1.000	0.523	1.000	0.503	1.000	Strong	no	no	cardiomyopathy, dilated, 2D
+SLC16A1	chr1	112909846	112959593	fix	1.000	0.999	0.492	0.999	0.503	0.999	Definitive	no	no	exercise-induced hyperinsulinism; ketoacidosis due to monocarboxylate transporter-1 deficiency
+ALMS1	chr2	73383757	73627166	fix	0.992	0.992	0.511	0.992	0.504	0.992	Definitive	no	no	Alstrom syndrome
+KRT12	chr17	40859302	40869223	alt	1.000	0.551	1.000	1.000	0.504	1.000	Definitive	no	no	corneal dystrophy, Meesmann, 1
+AAAS	chr12	53305455	53326864	fix	0.990	0.990	0.489	0.990	0.505	0.990	Definitive	no	no	triple-A syndrome
+CRYGC	chr2	208126136	208131828	novel	1.000	1.000	1.000	0.507	0.505	1.000	Definitive	no	no	cataract 2, multiple types
+GAA	chr17	80099555	80121881	fix	0.997	0.997	0.507	0.997	0.505	0.997	Definitive	yes	no	glycogen storage disease II
+HHAT	chr1	210326251	210678296	fix	0.996	0.996	0.519	0.996	0.505	0.996	Strong	no	yes	chondrodysplasia-pseudohermaphroditism syndrome
+NAXE	chr1	156589755	156611507	fix	0.998	0.998	0.514	0.998	0.505	0.998	Definitive	no	no	encephalopathy, progressive, early-onset, with brain edema and/or leukoencephalopathy, 1; mitochondrial disease
+PADI3	chr1	17247097	17286233	fix	0.999	0.999	0.498	0.999	0.505	0.999	Strong	no	no	uncombable hair syndrome 1
+PARN	chr16	14433699	14634728	alt	1.000	0.517	1.000	1.000	0.506	1.000	Definitive	no	yes	dyskeratosis congenita, autosomal recessive 6; pulmonary fibrosis and/or bone marrow failure, Telomere-related, 4
+WNT9B	chr17	46831200	46888730	alt	1.000	0.519	1.000	1.000	0.506	1.000	Moderate	no	no	renal agenesis
+PTEN	chr10	87861624	87973930	fix	0.997	0.997	0.505	0.997	0.507	0.997	Definitive	yes	yes	Cowden syndrome 1; Lhermitte-Duclos disease; PTEN hamartoma tumor syndrome; leiomyosarcoma; macrocephaly-autism syndrome; renal cell carcinoma
+TRAPPC4	chr11	119016762	119027454	fix	1.000	1.000	0.485	1.000	0.507	1.000	Definitive	no	yes	neurodevelopmental disorder with epilepsy, spasticity, and brain atrophy
+SLC19A1	chr21	45491571	45575365	fix	0.998	0.998	0.511	0.998	0.508	0.998	Moderate	no	no	combined immunodeficiency
+SMPD4	chr2	130149391	130184750	novel	0.996	0.996	0.996	0.500	0.508	1.000	Strong	no	no	neurodevelopmental disorder with microcephaly, arthrogryposis, and structural brain anomalies
+GCSH	chr16	81079944	81098395	fix	0.975	0.975	0.495	0.975	0.509	0.984	Definitive	no	no	multiple mitochondrial dysfunctions syndrome 7
+HMX1	chr4	8844075	8873839	fix	0.999	0.999	0.491	0.999	0.509	0.999	Definitive	no	no	oculoauricular syndrome
+OTUD7A	chr15	31473397	31872789	alt+novel	0.997	0.605	0.623	0.997	0.509	0.998	Moderate	no	no	neurodevelopmental disorder with hypotonia and seizures
+RIPK3	chr14	24334024	24342022	fix	1.000	1.000	0.507	1.000	0.509	1.000	Moderate	no	no	hereditary predisposition to infections
+SLC52A2	chr8	144331956	144363286	fix	0.995	0.995	0.479	0.995	0.509	0.995	Definitive	no	no	Brown-Vialetto-van Laere syndrome 2
+STING1	chr5	139473532	139484935	fix	0.995	0.995	0.499	0.995	0.509	0.995	Strong	no	no	STING-associated vasculopathy with onset in infancy
+KCNT2	chr1	196223778	196611225	novel	0.990	0.990	0.990	0.503	0.510	0.990	Definitive	no	yes	complex neurodevelopmental disorder; developmental and epileptic encephalopathy, 57
+LDHA	chr11	18392559	18410425	fix	0.998	0.998	0.515	0.998	0.510	0.998	Strong	no	yes	glycogen storage disease due to lactate dehydrogenase M-subunit deficiency
+TOP3A	chr17	18269427	18317007	novel	0.993	0.993	0.993	0.486	0.510	0.993	Definitive	no	no	microcephaly, growth restriction, and increased sister chromatid exchange 2; progressive external ophthalmoplegia with mitochondrial DNA deletions, autosomal recessive 5
+UBE2A	chrX	119572535	119593083	fix	1.000	1.000	0.517	1.000	0.510	1.000	Definitive	no	yes	intellectual developmental disorder, X-linked, syndromic, Nascimento type
+WDR45	chrX	49072432	49103170	novel	0.982	0.982	0.982	0.481	0.511	0.982	Definitive	no	yes	X-linked complex neurodevelopmental disorder; neurodegeneration with brain iron accumulation 5
+WDR73	chr15	84637284	84656343	fix	1.000	1.000	0.527	1.000	0.511	1.000	Strong	no	yes	Galloway-Mowat syndrome 1
+NANOS3	chr19	13860062	13882757	fix	0.999	0.999	0.532	0.999	0.512	0.999	Moderate	no	no	primary ovarian failure
+EIF4A3	chr17	80132368	80149151	fix	0.998	0.998	0.487	0.998	0.513	0.998	Definitive	no	no	Richieri Costa-Pereira syndrome
+EIF5A	chr17	7304998	7314463	fix	1.000	1.000	0.494	1.000	0.513	1.000	Strong	no	no	Faundes-Banka syndrome
+SLC25A26	chr3	66131609	66390116	fix	0.996	0.996	0.503	0.996	0.513	0.996	Definitive	no	no	combined oxidative phosphorylation deficiency 28; mitochondrial disease
+SRC	chr20	37342684	37408050	fix	0.993	0.993	0.483	0.993	0.513	0.993	Strong	no	no	thrombocytopenia 6
+STRA6	chr15	74177465	74214267	fix	1.000	1.000	0.501	1.000	0.513	1.000	Definitive	no	no	microphthalmia, syndromic 9
+HNRNPR	chr1	23301770	23346336	novel	0.998	0.998	0.998	0.516	0.515	0.998	Definitive	no	no	neurodevelopmental disorder with dysmorphic facies and skeletal and brain abnormalities; syndromic intellectual disability
+SAG	chr2	233305815	233349055	fix	0.999	0.999	0.527	0.999	0.515	0.999	Definitive	no	no	Oguchi disease-1; retinal disorder; retinitis pigmentosa 47; retinitis pigmentosa 96
+MAGEL2	chr15	23641548	23649867	fix	1.000	1.000	0.496	1.000	0.516	1.000	Definitive	no	yes	Schaaf-Yang syndrome
+PRKACA	chr19	14089687	14120084	fix	0.995	0.995	0.510	0.995	0.516	0.995	Strong	no	no	cardioacrofacial dysplasia; cardioacrofacial dysplasia 1
+UBR7	chr14	93205240	93231215	alt	0.998	0.505	0.998	0.998	0.516	0.998	Strong	no	no	Li-Campeau syndrome
+FLII	chr17	18242814	18260738	novel	0.994	0.994	0.994	0.491	0.518	0.994	Strong	no	no	cardiomyopathy, dilated, 2j
+AKT3	chr1	243486232	243853079	alt	0.999	0.495	0.999	0.999	0.519	0.999	Definitive	no	no	megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 1; megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 2; overgrowth syndrome and/or cerebral malformations due to abnormalities in MTOR pathway genes
+CACNA1C	chr12	1968771	2699950	fix	0.995	0.995	0.503	0.995	0.519	0.995	Definitive	no	no	Timothy syndrome; long QT syndrome; long QT syndrome 8; neurodevelopmental disorder with hypotonia, language delay, and skeletal defects with or without seizures
+PCGF2	chr17	38731897	38751817	alt	0.998	0.512	0.998	0.998	0.519	0.998	Definitive	no	no	turnpenny-fry syndrome
+TRIM71	chr3	32815996	32899824	fix	0.999	0.999	0.503	0.999	0.519	0.999	Strong	no	no	hydrocephalus, congenital communicating, 1
+ORAI1	chr12	121624549	121644677	fix	0.991	0.991	0.497	0.991	0.520	0.992	Definitive	no	no	combined immunodeficiency due to ORAI1 deficiency; myopathy, tubular aggregate, 2; tubular aggregate myopathy
+GCNT2	chr6	10490222	10631368	fix	0.999	0.999	0.512	0.999	0.521	0.999	Definitive	no	no	cataract 13 with adult I phenotype
+TGM1	chr14	24247113	24266432	fix	1.000	1.000	0.514	1.000	0.521	1.000	Definitive	no	no	autosomal recessive congenital ichthyosis 1
+TWIST2	chr2	238846031	238912534	fix	1.000	1.000	0.520	1.000	0.521	1.000	Definitive	no	no	Barber-Say syndrome; ablepharon macrostomia syndrome; focal facial dermal dysplasia type III
+GLIS2	chr16	4312760	4341597	alt	1.000	0.515	1.000	1.000	0.523	1.000	Strong	no	no	nephronophthisis 7
+CYP11A1	chr15	74335758	74369646	fix	1.000	1.000	0.510	1.000	0.524	1.000	Definitive	no	yes	Congenital adrenal insufficiency with 46, XY sex reversal OR 46,XY disorder of sex development-adrenal insufficiency due to CYP11A1 deficiency
+GCGR	chr17	81802131	81816008	fix	1.000	1.000	0.509	1.000	0.524	1.000	Strong	no	no	GCGR-related hyperglucagonemia
+KANSL1	chr17	46027915	46227389	alt	0.999	0.503	0.999	0.999	0.524	0.998	Definitive	no	no	Koolen-de Vries syndrome
+IQSEC3	chr12	64766	180455	alt	0.999	0.525	0.999	0.999	0.527	0.999	Moderate	no	no	intellectual disability
+NUP160	chr11	47776086	47850555	fix	0.999	0.999	0.520	0.999	0.527	0.999	Strong	no	yes	nephrotic syndrome, type 19
+ZP2	chr16	21195449	21216510	fix	0.999	0.999	0.504	0.999	0.528	0.999	Definitive	no	no	inherited oocyte maturation defect; oocyte maturation defect 6
+MASP1	chr3	187215281	187293980	fix	1.000	1.000	0.498	1.000	0.529	1.000	Definitive	no	no	3MC syndrome 1
+KLF13	chr15	31324834	31437665	alt+novel	1.000	0.639	0.641	1.000	0.530	1.000	Moderate	no	no	congenital heart disease
+OSGEP	chr14	20444400	20457089	fix	1.000	1.000	0.553	1.000	0.531	1.000	Strong	no	no	Galloway-Mowat syndrome 3
+ARHGEF10	chr8	1821925	1960641	alt	1.000	0.543	1.000	1.000	0.534	1.000	Moderate	no	no	autosomal dominant slowed nerve conduction velocity
+PRDM9	chr5	23441585	23530093	novel	0.999	0.999	0.999	0.556	0.537	0.999	Strong	no	no	primary ovarian failure
+SLC37A4	chr11	119022113	119032906	fix	1.000	1.000	0.522	1.000	0.537	1.000	Definitive	no	yes	congenital disorder of glycosylation, type IIw; glycogen storage disease Ib; glycogen storage disease type 1 due to SLC37A4 mutation
+RPS17	chr15	82534749	82542459	alt	0.999	0.543	0.999	0.999	0.538	0.999	Strong	no	no	Diamond-Blackfan anemia 4
+DSCAM	chr21	40008998	40849158	fix	0.994	0.994	0.532	0.994	0.540	0.995	Strong	no	no	autism; autism spectrum disorder
+MYT1	chr20	64100393	64244253	alt	1.000	0.544	1.000	1.000	0.541	1.000	Strong	no	no	oculoauriculovertebral spectrum with radial defects
+GPI	chr19	34357479	34404413	alt	0.994	0.731	0.623	0.994	0.545	0.994	Strong	no	no	hemolytic anemia due to glucophosphate isomerase deficiency
+TCF20	chr22	42158012	42345616	alt+novel	1.000	0.657	1.000	0.560	0.545	0.866	Definitive	no	no	developmental delay with variable intellectual impairment and behavioral abnormalities
+NF1	chr17	31092926	31384116	fix	0.995	0.995	0.547	0.995	0.548	0.997	Definitive	no	no	Moyamoya disease; neurofibromatosis type 1; neurofibromatosis-Noonan syndrome

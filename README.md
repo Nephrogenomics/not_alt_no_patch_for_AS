@@ -51,10 +51,13 @@ except where stated.
 | Manuscript item | Script | Input |
 |---|---|---|
 | Figure 1 | `figures/fig1_observation.py <supp dir> <out dir>` | Additional file 2 |
-| Figure 2 | IGV 2.18.2, batch script `figures/fig2_igv.batch` (region BAM not distributed; SA, MM, ML and MN tags removed), then `figures/fig2_svg_to_pdf.py` (IGV's SVG snapshot to a vector PDF, track names shortened, text not clipped; needs rsvg-convert) | CRAM of P049, C2-CFB and CD46 regions |
+| Figure 2 | IGV 2.18.2, batch script `figures/fig2_igv.batch` (region BAM not distributed; SA, MM, ML and MN tags removed), then `figures/fig2_svg_to_pdf.py` (IGV's SVG snapshot to a vector PDF, track names shortened, text not clipped; needs rsvg-convert), then `figures/fig2_relayout.py` (depth track enlarged, titles and depth axis redrawn; alignments unchanged) | CRAM of P049, C2-CFB and CD46 regions |
 | Figure 3 | `figures/fig3_reference_change.py <supp dir> <out dir>` | Additional file 2 |
 | Figure 4 | `figures/fig4_locus_depth.py <supp dir> <out dir> [capture BED]` | Additional file 4, `bed/CKD_SU_V6_no_alt.bed` |
 | Figure 5 | `figures/fig5_read_length.py <supp dir> <out dir>` | `data/fig5_reads.tsv`, `data/fig5_read_lengths.tsv`, Additional file 5 |
+| Figure 8 | `figures/fig8_real_reads.py results/realreads_p14_genes.tsv results/fulllen_mapq_genes.tsv <out stem>` | `results/realreads_p14_genes.tsv` (from `cohort/realign_p14/`, sequence data not public), `results/fulllen_mapq_genes.tsv` |
+| Additional file 8 | `cohort/realign_p14/` (`results/realreads_p14_genes.tsv`) | per-sample CRAM (not public), hg38.p14 FASTA |
+| Additional file 3, Table S6 (allele balance) | `cohort/allele_balance/` (`results/allele_balance_summary.txt`) | per-sample CRAM (not public) |
 | Figure 6 | `code/fig6_emulation.py` | `results/emu_mhc_summary.tsv` (from `run.sh`) |
 | Figure 7 | `code/fig7_patches.py`, via `code/run_p14_patches.sh` | hg38.p14 FASTA (`results/fig7_patches*`) |
 | Graphical abstract | `figures/graphical_abstract.py <out dir>` | numbers of the manuscript |
@@ -64,7 +67,7 @@ except where stated.
 | Statistical tests (Figures 1 and 3, Table 2 A vs B, Additional file 3, Table S2, run-date OR) | `cohort/compute_statistics.py <supp dir>` | Additional file 2 |
 | Depths and per-locus ratios from the sequence data | `cohort/reproduce_no_alt_no_patch.py` | per-sample gVCF and CRAM (not public) |
 | MinKNOW rejections (Additional file 3, Table S3) | `cohort/endreason_analysis.py <run-report dir> <sample key> <Additional file 2>` | run reports joined to read identifiers (not public) |
-| Additional file 6, clinical reach of the loss | `code/run_p14.sh`, then `code/clinical_genes.py --af6` | hg38.p14 FASTA, GenCC export, ACMG SF list |
+| Additional file 6, clinical reach of the loss | `code/run_p14.sh`, `code/p14_gene_keep.py`, then `code/clinical_genes.py --af6` | hg38.p14 FASTA, GenCC export, ACMG SF list |
 | Additional file 7 | `code/run_projected_bed.sh`, `code/summarize_projbed.py` (tables joined from `results/projbed_*`) | hg38.p14 FASTA |
 
 **MHC-wide depletion index** (Table 2; column `MHC_index_mean_depth` of Additional file 2): per sample, the
@@ -161,28 +164,33 @@ bash code/run_p14.sh hg38.p14.fa.gz fixLocations.txt.gz altLocations.txt.gz genc
 The run splits hg38.p14 into the primary assembly, the 261 GRCh38 ALT contigs, 166 GRC fix patches and
 90 novel patches. A patch is any `*_alt` contig absent from hs38DH. It then emulates capture against
 the primary assembly alone, the primary plus each class, and the full p14. The loci are the 1,673
-protein-coding genes (GENCODE v38, ± 2 kb) that overlap a counterpart contig, each with 100
-molecules. The target BED is the same genes in primary coordinates. Results:
+protein-coding genes (GENCODE v38, ± 2 kb) that overlap a counterpart contig, each with 1,000
+molecules (`N=1000`, seed 20261219; a first run used 100). The target BED is the same genes in primary coordinates. Results:
 `results/emu_p14_summary.tsv` and `results/p14_gene_keep.tsv` (one row per gene; reads simulated
-from the primary sequence).
+from the primary sequence; `code/p14_gene_keep.py` adds the Wilson 95 % interval of each keep-rate, about 3 points on
+either side).
 
-Number of genes with keep-rate < 0.5 under the primary-hit rule:
+A contig identical to the primary sequence gives a keep-rate of 0.5, and 783 genes fall between 0.45 and 0.55 under
+hg38.p14. A count of genes "below 0.5" therefore depends on the draw: 358 genes changed side between the run with 100
+molecules and the run with 1,000, against 33 at 0.8. Genes are counted below 0.55 and below 0.8.
 
-| capture reference | genes < 0.5 | genes < 0.8 |
+Number of genes under the primary-hit rule (in brackets, genes whose whole interval is below 0.8):
+
+| capture reference | genes < 0.55 | genes < 0.8 |
 |---|---|---|
-| primary only | 1 | 19 |
-| + 261 ALT | 341 | 721 |
-| + 166 fix patches | 242 | 708 |
-| + 90 novel patches | 63 | 234 |
-| hg38.p14 (all) | 680 | 1,504 |
+| primary only | 4 | 15 [15] |
+| + 261 ALT | 485 | 729 [721] |
+| + 166 fix-patch contigs (164 patches, two in two versions) | 511 | 710 [696] |
+| + 90 novel patches | 133 | 236 [230] |
+| hg38.p14 (all) | 1,101 | 1,511 [1,483] |
 
 - **Fix patches deplete as much as ALT contigs do.** A fix patch is a near-identical copy of a
-  primary region, so the primary hit falls on it about half the time: the median keep-rate is 0.53
+  primary region, so the primary hit falls on it about half the time: the median keep-rate is 0.51
   for the 666 genes under a fix patch only.
 - **Genes on the study panel (CKD_SU_V6) that would be hit under hg38.p14**, with keep-rate under the
   patch class alone:
-  - *ADAMTS13* (fix, 0.44);
-  - *CFH* 0.64, *CFHR2* 0.66, *CFHR4* 0.54, *CFHR5* 0.60 and *F13B* 0.47 (novel patch over the RCA
+  - *ADAMTS13* (fix, 0.52);
+  - *CFH* 0.70, *CFHR2* 0.60, *CFHR4* 0.62, *CFHR5* 0.63 and *F13B* 0.49 (novel patch over the RCA
     cluster);
   - *ACTN4* (0.50), *WDR73*, *PTEN*, *SDHB*, *NLRP3*;
   - in addition to the MHC.
@@ -305,24 +313,24 @@ doi:10.1016/j.gim.2025.101454) are not distributed here. A gene counts as a dise
 GenCC submitter classifies it Definitive, Strong or Moderate. Keep-rates are those of
 `results/p14_gene_keep.tsv` (primary-hit rule, gene ± 2 kb).
 
-| capture reference | genes with keep < 0.5 | of which disease genes | of which ACMG SF | disease genes with keep < 0.8 |
+| capture reference | genes with keep < 0.55 | of which disease genes | of which ACMG SF | disease genes with keep < 0.8 |
 |---|---|---|---|---|
-| primary + 261 ALT | 341 | 55 | 0 | 127 |
-| primary + fix patches | 242 | 47 | 1 (*COL3A1*) | 141 |
-| primary + novel patches | 63 | 12 | 0 | 37 |
-| hg38.p14 | 680 | 114 | 3 (*COL3A1*, *GAA*, *PTEN*) | 285 |
+| primary + 261 ALT | 485 | 73 | 1 (*MYH11*) | 130 |
+| primary + fix patches | 511 | 94 | 4 (*APOB*, *COL3A1*, *GAA*, *PTEN*) | 140 |
+| primary + novel patches | 133 | 22 | 0 | 36 |
+| hg38.p14 | 1,101 | 201 | 4 (*APOB*, *COL3A1*, *GAA*, *PTEN*) | 288 |
 
 The rows are separate counts, not subsets of one another. An identical copy leaves a keep-rate close to 0.5, so the
-count below 0.5 is sensitive to sampling (100 molecules per gene); the count below 0.8 is the more robust one.
-Against the primary assembly alone, one disease gene is below 0.8 and none below 0.5.
+threshold is 0.55 and not 0.5 (1,000 molecules per gene; see above). Against the primary assembly alone, no disease
+gene is below 0.8.
 
 - 325 of the 1,673 genes with a counterpart contig are established disease genes, and 7 are on the ACMG SF
   list.
-- Under hg38.p14 the six actionable genes that lose reads are *COL3A1* 0.44, *GAA* 0.47, *PTEN* 0.49 and
-  *APOB* 0.51 (fix patches), *MYH11* 0.54 (ALT) and *SDHB* 0.69 (fix).
-- Disease genes below 0.5 include *CYP21A2*, *TNXB*, *TAP1*/*TAP2*, *PSMB8*/*PSMB9*, *SMN2*, *HRAS*, *SMARCB1*,
+- Under hg38.p14 the six actionable genes that lose reads are *APOB* 0.47, *COL3A1* 0.49, *GAA* 0.51 and
+  *PTEN* 0.51 (fix patches), *MYH11* 0.55 (ALT) and *SDHB* 0.68 (fix); *KCNQ1* keeps 0.92.
+- Disease genes below 0.55 include *CYP21A2*, *TNXB*, *TAP1*/*TAP2*, *PSMB8*/*PSMB9*, *SMN2*, *HRAS*, *SMARCB1*,
   *ZAP70*, *ORAI1*, *SURF1* and *ALMS1*.
-- Under the readfish rule, 8 of the 114 stay below 0.8.
+- Under the readfish rule, 9 of the 201 stay below 0.8.
 - A gene value averages the gene ± 2 kb; a patch may cover only part of a gene.
 
 Full list: `results/clinical_genes_genes.tsv`; numbers: `results/clinical_genes_numbers.txt`.
@@ -340,8 +348,67 @@ Reads of 6 and 15 kb simulated from the 1,673 genes (primary haplotype, 1 % erro
 | hg38.p14, minimap2 `--alt` (20 reads per gene) | 99.7 % | not run |
 
 Length helps where the copies differ, not where they are identical: *ADAMTS13*, *GAA* and *ZAP70* have no usable read
-against hg38.p14 at either length. `--alt` takes the list of non-primary contigs and is off by default. Simulation
-only, without variant calling. Per gene: `results/fulllen_genes.tsv`.
+against hg38.p14 at either length. `--alt` takes the list of non-primary contigs and is off by default. Per gene:
+`results/fulllen_genes.tsv`.
+
+The threshold matters (`code/fulllen_mapq.py`, `results/fulllen_mapq_genes.tsv`, 6-kb reads): against hg38.p14 the
+usable fraction is 43.6 % at MAPQ >= 1, 38.0 % at MAPQ >= 5 and 27.0 % at MAPQ >= 20; with `--alt` it is 99.7 %, 99.1 %
+and 97.9 %, as against the primary assembly alone.
+
+## Real reads re-aligned to hg38.p14 (`cohort/realign_p14/`, Figure 8)
+
+Reads of 43 clinical libraries captured against an alt-free reference, at the panel genes that have a counterpart
+contig, re-aligned with minimap2 2.31 map-ont to the primary assembly of hg38.p14, to the full hg38.p14, and to the
+full hg38.p14 with `--alt`. Depth with samtools bedcov, SNVs with bcftools (MAPQ >= 20, QUAL >= 30, depth >= 10, no
+indel). The sequence data are not public; `results/realreads_p14_genes.tsv` gives the result per gene, aggregated over
+the libraries (147 genes with a depth of 8 or more on the primary assembly in at least three libraries), and
+`results/realreads_p14_summary.txt` the totals. `results/realreads_p14_snv_profile.txt` compares the SNVs lost with the SNVs kept
+(transition/transversion ratio, frequency across libraries; `cohort/realign_p14/m5_snv_sites.py` and `m5_snv_profile.py`;
+the list of sites is not distributed). `results/table3_ten_genes.tsv` (`code/table3_genes.py`) is Table 3 of the manuscript.
+
+| | hg38.p14, default | hg38.p14, `--alt` |
+|---|---|---|
+| reads whose primary alignment is on an ALT or patch contig (median of libraries) | 40.1 % | 2.5 % |
+| genes outside HLA (133) below half of their depth on the primary assembly (MAPQ >= 20) | 119 | 0 |
+| SNVs of these genes that are no longer called | 66.9 % | 2.8 % |
+| HLA genes (14) below 80 % of their depth | 14 | 11 |
+| SNVs of the HLA genes that are no longer called | 94.2 % | 79.1 % |
+
+At *C2* and *CFB* every SNV is lost by default and none with `--alt`. `--alt` does not restore the HLA genes: reads
+from divergent HLA haplotypes still align better to the MHC ALT haplotypes. Real reads lose more than the simulated
+ones (median relative depth 0.04 at MAPQ >= 1, against 0.47 usable in simulation).
+
+```bash
+export WORKDIR=<folder with the scripts> MANIFEST=<cohort manifest> REF=<GRCh38 no-ALT analysis set FASTA>
+sbatch m5_prep.sbatch      # hg38.p14 (put hg38.p14.fa.gz in WORKDIR), primary assembly, minimap2 indexes, task list
+sbatch m5_array.sbatch     # one task per library
+python3 m5_summarise.py    # per-gene table and totals
+```
+
+## Allele balance at heterozygous sites (`cohort/allele_balance/`)
+
+Does the capture lose one allele more than the other? Allele counts (bcftools mpileup, MAPQ >= 20, base quality >= 10)
+at heterozygous sites of the *C2*-*CFB* block, the HLA class I and class II genes and 20 control intervals of the
+panel, in 108 libraries captured against an ALT-bearing reference and 43 against an alt-free one. Sites are chosen in
+the alt-free libraries only (heterozygous in at least two other libraries). The counts of the alt-free libraries are
+thinned to the depths of the ALT-bearing ones (exact hypergeometric expectation) before the comparison; intervals
+from 1,000 resamplings of the libraries. `results/allele_balance_summary.txt`; restricted to the 21 alt-free
+libraries of the analysed cohort: `results/allele_balance_summary_cohort_only.txt`.
+
+| regions | sites | apparent heterozygotes, ratio | minor-allele fraction, ratio | reference-allele reads, ratio |
+|---|---|---|---|---|
+| control intervals | 10,266 | 0.99 (0.95-1.04) | 1.00 (1.00-1.00) | 1.00 (1.00-1.00) |
+| *C2*-*CFB* | 191 | 0.91 (0.73-1.15) | 0.99 (0.98-1.00) | 1.02 (0.99-1.04) |
+| HLA class I | 1,660 | 0.68 (0.58-0.81) | 0.92 (0.90-0.94) | 1.14 (1.09-1.18) |
+| HLA class II | 7,263 | 0.47 (0.38-0.57) | 0.93 (0.91-0.95) | 1.08 (1.05-1.12) |
+
+No imbalance is detected at *C2*-*CFB*. At the HLA genes the remaining reads favour the reference allele. The two
+groups are different persons, and the analysis does not tell ejection from poorer alignment of short remnants.
+
+```bash
+export WORKDIR=<folder with the scripts> MANIFEST=<cohort manifest> REF=<GRCh38 no-ALT analysis set FASTA>
+sbatch m4.sbatch           # counts, site list, counts at the sites, statistics (m4_summary.txt)
+```
 
 ## Short paired reads, minimap2 and bwa-mem (`code/run_shortread.sh`)
 
@@ -356,9 +423,13 @@ genes. Usable as above (primary alignment on the gene, MAPQ >= 1). bwa-mem 0.7.1
 | hg38.p14, bwa-mem, .alt ignored (`-j`) | 15.9 % | 13.8 % | 306 |
 | hg38.p14, bwa-mem ALT-aware, all ALT contigs and patches listed | 93.1 % | 91.9 % | 5 |
 | hg38.p14, bwa-mem ALT-aware, only the 261 GRCh38 ALT contigs listed | 47.4 % | 45.9 % | 185 |
+| + 261 ALT, no patch, bwa-mem without .alt file | 56.7 % | 54.7 % | 143 |
+| + 261 ALT, no patch, bwa-mem with the 261 ALT contigs listed (common setting) | 93.1 % | 91.8 % | 5 |
 
 Short reads lose more than long reads; what protects them is bwa-mem's ALT-aware mode, not their length. The .alt list
-distributed for GRCh38 (bwakit hs38DH) has no patch, so the patches are not covered. minimap2 `--alt` has no effect in
+distributed for GRCh38 (bwakit hs38DH) has no patch, so the patches are not covered. In the common setting, an ALT
+reference without patch and its standard list, bwa-mem loses nothing: no gene differs by more than 0.1 from the
+primary assembly alone. minimap2 `--alt` has no effect in
 the sr preset. History of `--alt` (minimap2 git): added 20 Jan 2020 (commit eb3ed69), first released in 2.18 (9 Apr 2021),
 not in the release notes or the README, one line in the man page, off by default, not exposed by mappy (used by readfish).
 Per gene: `results/shortread_genes.tsv`.

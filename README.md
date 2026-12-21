@@ -57,6 +57,7 @@ except where stated.
 | Figure 5 | `figures/fig5_read_length.py <supp dir> <out dir>` | `data/fig5_reads.tsv`, `data/fig5_read_lengths.tsv`, Additional file 5 |
 | Figure 8 | `figures/fig8_real_reads.py results/realreads_p14_genes.tsv results/fulllen_mapq_genes.tsv <out stem>` | `results/realreads_p14_genes.tsv` (from `cohort/realign_p14/`, sequence data not public), `results/fulllen_mapq_genes.tsv` |
 | Additional file 8 | `cohort/realign_p14/` (`results/realreads_p14_genes.tsv`) | per-sample CRAM (not public), hg38.p14 FASTA |
+| Additional file 9 | `cohort/realign_p14/hla_prep.sbatch`, `hla_array.sbatch`, then `hla_summarise.py` (`results/realreads_hla_by_gene.tsv`, `results/realreads_hla_reads.tsv`) | per-sample CRAM (not public), hg38.p14 FASTA |
 | Additional file 3, Table S6 (allele balance) | `cohort/allele_balance/` (`results/allele_balance_summary.txt`) | per-sample CRAM (not public) |
 | Figure 6 | `code/fig6_emulation.py` | `results/emu_mhc_summary.tsv` (from `run.sh`) |
 | Figure 7 | `code/fig7_patches.py`, via `code/run_p14_patches.sh` | hg38.p14 FASTA (`results/fig7_patches*`) |

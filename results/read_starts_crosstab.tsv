@@ -1,0 +1,280 @@
+alignment_of_read_start	capture_reference_group	locus	placement_of_read_start	mapping_quality	minknow_record	reads
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	ALT_contig	mapq0	no_record	13743
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	ALT_contig	mapq0	read_to_end	2760
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	ALT_contig	mapq0	rejected	7188
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	ALT_contig	mapq>=1	no_record	1326
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	ALT_contig	mapq>=1	read_to_end	193
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	ALT_contig	mapq>=1	rejected	787
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	decoy_or_unplaced	mapq>=1	no_record	1
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	no_record	4015
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	read_to_end	959
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	rejected	2094
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	no_record	27
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	read_to_end	44
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	rejected	27
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	no_record	1
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	read_to_end	2
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	rejected	1
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	no_record	18
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	read_to_end	14
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	rejected	17
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	unmapped	NA	no_record	9
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	unmapped	NA	read_to_end	21
+hs38DH, map-ont preset	ALT-bearing	C4A-C4B	unmapped	NA	rejected	1
+hs38DH, map-ont preset	ALT-bearing	CD46	decoy_or_unplaced	mapq0	no_record	1
+hs38DH, map-ont preset	ALT-bearing	CD46	decoy_or_unplaced	mapq>=1	read_to_end	2
+hs38DH, map-ont preset	ALT-bearing	CD46	decoy_or_unplaced	mapq>=1	rejected	1
+hs38DH, map-ont preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	no_record	24543
+hs38DH, map-ont preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	read_to_end	17954
+hs38DH, map-ont preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	rejected	254
+hs38DH, map-ont preset	ALT-bearing	CD46	primary_elsewhere	mapq0	no_record	1
+hs38DH, map-ont preset	ALT-bearing	CD46	primary_elsewhere	mapq0	read_to_end	2
+hs38DH, map-ont preset	ALT-bearing	CD46	primary_elsewhere	mapq0	rejected	1
+hs38DH, map-ont preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	no_record	30
+hs38DH, map-ont preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	read_to_end	15
+hs38DH, map-ont preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	rejected	16
+hs38DH, map-ont preset	ALT-bearing	CD46	unmapped	NA	no_record	5
+hs38DH, map-ont preset	ALT-bearing	CD46	unmapped	NA	read_to_end	19
+hs38DH, map-ont preset	ALT-bearing	CD46	unmapped	NA	rejected	2
+hs38DH, map-ont preset	ALT-bearing	CFB	ALT_contig	mapq0	no_record	2583
+hs38DH, map-ont preset	ALT-bearing	CFB	ALT_contig	mapq0	read_to_end	534
+hs38DH, map-ont preset	ALT-bearing	CFB	ALT_contig	mapq0	rejected	1325
+hs38DH, map-ont preset	ALT-bearing	CFB	ALT_contig	mapq>=1	no_record	106
+hs38DH, map-ont preset	ALT-bearing	CFB	ALT_contig	mapq>=1	read_to_end	18
+hs38DH, map-ont preset	ALT-bearing	CFB	ALT_contig	mapq>=1	rejected	79
+hs38DH, map-ont preset	ALT-bearing	CFB	primary_at_locus	mapq0	no_record	490
+hs38DH, map-ont preset	ALT-bearing	CFB	primary_at_locus	mapq0	read_to_end	110
+hs38DH, map-ont preset	ALT-bearing	CFB	primary_at_locus	mapq0	rejected	232
+hs38DH, map-ont preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	no_record	10
+hs38DH, map-ont preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	read_to_end	8
+hs38DH, map-ont preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	rejected	4
+hs38DH, map-ont preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	no_record	4
+hs38DH, map-ont preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	read_to_end	5
+hs38DH, map-ont preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	rejected	1
+hs38DH, map-ont preset	ALT-bearing	CFB	unmapped	NA	no_record	2
+hs38DH, map-ont preset	ALT-bearing	CFB	unmapped	NA	read_to_end	3
+hs38DH, map-ont preset	alt-free	C4A-C4B	ALT_contig	mapq0	no_record	6052
+hs38DH, map-ont preset	alt-free	C4A-C4B	ALT_contig	mapq0	read_to_end	1684
+hs38DH, map-ont preset	alt-free	C4A-C4B	ALT_contig	mapq0	rejected	32
+hs38DH, map-ont preset	alt-free	C4A-C4B	ALT_contig	mapq>=1	no_record	595
+hs38DH, map-ont preset	alt-free	C4A-C4B	ALT_contig	mapq>=1	read_to_end	172
+hs38DH, map-ont preset	alt-free	C4A-C4B	ALT_contig	mapq>=1	rejected	3
+hs38DH, map-ont preset	alt-free	C4A-C4B	primary_at_locus	mapq0	no_record	1822
+hs38DH, map-ont preset	alt-free	C4A-C4B	primary_at_locus	mapq0	read_to_end	428
+hs38DH, map-ont preset	alt-free	C4A-C4B	primary_at_locus	mapq0	rejected	6
+hs38DH, map-ont preset	alt-free	C4A-C4B	primary_at_locus	mapq>=1	no_record	66
+hs38DH, map-ont preset	alt-free	C4A-C4B	primary_at_locus	mapq>=1	read_to_end	4
+hs38DH, map-ont preset	alt-free	C4A-C4B	primary_elsewhere	mapq>=1	no_record	5
+hs38DH, map-ont preset	alt-free	C4A-C4B	primary_elsewhere	mapq>=1	read_to_end	3
+hs38DH, map-ont preset	alt-free	C4A-C4B	unmapped	NA	read_to_end	2
+hs38DH, map-ont preset	alt-free	CD46	primary_at_locus	mapq>=1	no_record	9087
+hs38DH, map-ont preset	alt-free	CD46	primary_at_locus	mapq>=1	read_to_end	2096
+hs38DH, map-ont preset	alt-free	CD46	primary_at_locus	mapq>=1	rejected	27
+hs38DH, map-ont preset	alt-free	CD46	primary_elsewhere	mapq>=1	no_record	8
+hs38DH, map-ont preset	alt-free	CD46	unmapped	NA	no_record	4
+hs38DH, map-ont preset	alt-free	CD46	unmapped	NA	read_to_end	2
+hs38DH, map-ont preset	alt-free	CFB	ALT_contig	mapq0	no_record	1601
+hs38DH, map-ont preset	alt-free	CFB	ALT_contig	mapq0	read_to_end	397
+hs38DH, map-ont preset	alt-free	CFB	ALT_contig	mapq0	rejected	3
+hs38DH, map-ont preset	alt-free	CFB	ALT_contig	mapq>=1	no_record	87
+hs38DH, map-ont preset	alt-free	CFB	ALT_contig	mapq>=1	read_to_end	14
+hs38DH, map-ont preset	alt-free	CFB	primary_at_locus	mapq0	no_record	304
+hs38DH, map-ont preset	alt-free	CFB	primary_at_locus	mapq0	read_to_end	65
+hs38DH, map-ont preset	alt-free	CFB	primary_at_locus	mapq>=1	no_record	5
+hs38DH, map-ont preset	alt-free	CFB	primary_elsewhere	mapq>=1	no_record	4
+hs38DH, sr preset	ALT-bearing	C4A-C4B	ALT_contig	mapq0	no_record	13793
+hs38DH, sr preset	ALT-bearing	C4A-C4B	ALT_contig	mapq0	read_to_end	2753
+hs38DH, sr preset	ALT-bearing	C4A-C4B	ALT_contig	mapq0	rejected	7239
+hs38DH, sr preset	ALT-bearing	C4A-C4B	ALT_contig	mapq>=1	no_record	1328
+hs38DH, sr preset	ALT-bearing	C4A-C4B	ALT_contig	mapq>=1	read_to_end	185
+hs38DH, sr preset	ALT-bearing	C4A-C4B	ALT_contig	mapq>=1	rejected	799
+hs38DH, sr preset	ALT-bearing	C4A-C4B	decoy_or_unplaced	mapq>=1	no_record	1
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	no_record	3969
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	read_to_end	976
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	rejected	2031
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	no_record	19
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	read_to_end	45
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	rejected	25
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	no_record	2
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	read_to_end	2
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	rejected	1
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	no_record	19
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	read_to_end	17
+hs38DH, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	rejected	17
+hs38DH, sr preset	ALT-bearing	C4A-C4B	unmapped	NA	no_record	9
+hs38DH, sr preset	ALT-bearing	C4A-C4B	unmapped	NA	read_to_end	15
+hs38DH, sr preset	ALT-bearing	C4A-C4B	unmapped	NA	rejected	3
+hs38DH, sr preset	ALT-bearing	CD46	ALT_contig	mapq0	no_record	1
+hs38DH, sr preset	ALT-bearing	CD46	decoy_or_unplaced	mapq>=1	read_to_end	1
+hs38DH, sr preset	ALT-bearing	CD46	decoy_or_unplaced	mapq>=1	rejected	1
+hs38DH, sr preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	no_record	24540
+hs38DH, sr preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	read_to_end	17948
+hs38DH, sr preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	rejected	254
+hs38DH, sr preset	ALT-bearing	CD46	primary_elsewhere	mapq0	no_record	1
+hs38DH, sr preset	ALT-bearing	CD46	primary_elsewhere	mapq0	read_to_end	3
+hs38DH, sr preset	ALT-bearing	CD46	primary_elsewhere	mapq0	rejected	1
+hs38DH, sr preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	no_record	30
+hs38DH, sr preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	read_to_end	17
+hs38DH, sr preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	rejected	18
+hs38DH, sr preset	ALT-bearing	CD46	unmapped	NA	no_record	8
+hs38DH, sr preset	ALT-bearing	CD46	unmapped	NA	read_to_end	23
+hs38DH, sr preset	ALT-bearing	CFB	ALT_contig	mapq0	no_record	2639
+hs38DH, sr preset	ALT-bearing	CFB	ALT_contig	mapq0	read_to_end	536
+hs38DH, sr preset	ALT-bearing	CFB	ALT_contig	mapq0	rejected	1335
+hs38DH, sr preset	ALT-bearing	CFB	ALT_contig	mapq>=1	no_record	100
+hs38DH, sr preset	ALT-bearing	CFB	ALT_contig	mapq>=1	read_to_end	20
+hs38DH, sr preset	ALT-bearing	CFB	ALT_contig	mapq>=1	rejected	81
+hs38DH, sr preset	ALT-bearing	CFB	primary_at_locus	mapq0	no_record	443
+hs38DH, sr preset	ALT-bearing	CFB	primary_at_locus	mapq0	read_to_end	105
+hs38DH, sr preset	ALT-bearing	CFB	primary_at_locus	mapq0	rejected	219
+hs38DH, sr preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	no_record	7
+hs38DH, sr preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	read_to_end	8
+hs38DH, sr preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	rejected	5
+hs38DH, sr preset	ALT-bearing	CFB	primary_elsewhere	mapq0	read_to_end	1
+hs38DH, sr preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	no_record	4
+hs38DH, sr preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	read_to_end	5
+hs38DH, sr preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	rejected	1
+hs38DH, sr preset	ALT-bearing	CFB	unmapped	NA	no_record	2
+hs38DH, sr preset	ALT-bearing	CFB	unmapped	NA	read_to_end	3
+hs38DH, sr preset	alt-free	C4A-C4B	ALT_contig	mapq0	no_record	6058
+hs38DH, sr preset	alt-free	C4A-C4B	ALT_contig	mapq0	read_to_end	1652
+hs38DH, sr preset	alt-free	C4A-C4B	ALT_contig	mapq0	rejected	30
+hs38DH, sr preset	alt-free	C4A-C4B	ALT_contig	mapq>=1	no_record	600
+hs38DH, sr preset	alt-free	C4A-C4B	ALT_contig	mapq>=1	read_to_end	177
+hs38DH, sr preset	alt-free	C4A-C4B	ALT_contig	mapq>=1	rejected	2
+hs38DH, sr preset	alt-free	C4A-C4B	primary_at_locus	mapq0	no_record	1812
+hs38DH, sr preset	alt-free	C4A-C4B	primary_at_locus	mapq0	read_to_end	457
+hs38DH, sr preset	alt-free	C4A-C4B	primary_at_locus	mapq0	rejected	9
+hs38DH, sr preset	alt-free	C4A-C4B	primary_at_locus	mapq>=1	no_record	65
+hs38DH, sr preset	alt-free	C4A-C4B	primary_at_locus	mapq>=1	read_to_end	2
+hs38DH, sr preset	alt-free	C4A-C4B	primary_elsewhere	mapq0	no_record	1
+hs38DH, sr preset	alt-free	C4A-C4B	primary_elsewhere	mapq>=1	no_record	4
+hs38DH, sr preset	alt-free	C4A-C4B	primary_elsewhere	mapq>=1	read_to_end	3
+hs38DH, sr preset	alt-free	C4A-C4B	unmapped	NA	read_to_end	2
+hs38DH, sr preset	alt-free	CD46	primary_at_locus	mapq>=1	no_record	9088
+hs38DH, sr preset	alt-free	CD46	primary_at_locus	mapq>=1	read_to_end	2096
+hs38DH, sr preset	alt-free	CD46	primary_at_locus	mapq>=1	rejected	27
+hs38DH, sr preset	alt-free	CD46	primary_elsewhere	mapq>=1	no_record	8
+hs38DH, sr preset	alt-free	CD46	unmapped	NA	no_record	3
+hs38DH, sr preset	alt-free	CD46	unmapped	NA	read_to_end	2
+hs38DH, sr preset	alt-free	CFB	ALT_contig	mapq0	no_record	1629
+hs38DH, sr preset	alt-free	CFB	ALT_contig	mapq0	read_to_end	391
+hs38DH, sr preset	alt-free	CFB	ALT_contig	mapq0	rejected	3
+hs38DH, sr preset	alt-free	CFB	ALT_contig	mapq>=1	no_record	85
+hs38DH, sr preset	alt-free	CFB	ALT_contig	mapq>=1	read_to_end	15
+hs38DH, sr preset	alt-free	CFB	primary_at_locus	mapq0	no_record	278
+hs38DH, sr preset	alt-free	CFB	primary_at_locus	mapq0	read_to_end	70
+hs38DH, sr preset	alt-free	CFB	primary_at_locus	mapq>=1	no_record	5
+hs38DH, sr preset	alt-free	CFB	primary_elsewhere	mapq>=1	no_record	4
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	decoy_or_unplaced	mapq>=1	no_record	1
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	no_record	14686
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	read_to_end	2800
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	rejected	7863
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	no_record	4425
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	read_to_end	1155
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	rejected	2233
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	no_record	1
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	read_to_end	1
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	rejected	1
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	no_record	18
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	read_to_end	16
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	rejected	17
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	unmapped	NA	no_record	9
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	unmapped	NA	read_to_end	21
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	C4A-C4B	unmapped	NA	rejected	1
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	decoy_or_unplaced	mapq0	no_record	1
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	decoy_or_unplaced	mapq>=1	read_to_end	2
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	no_record	24543
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	read_to_end	17954
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	rejected	254
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	primary_elsewhere	mapq0	read_to_end	2
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	no_record	31
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	read_to_end	15
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	rejected	18
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	unmapped	NA	no_record	5
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	unmapped	NA	read_to_end	19
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CD46	unmapped	NA	rejected	2
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	no_record	3189
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	read_to_end	670
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	rejected	1640
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	no_record	4
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	read_to_end	5
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	rejected	1
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CFB	unmapped	NA	no_record	2
+GRCh38 no-ALT analysis set, map-ont preset	ALT-bearing	CFB	unmapped	NA	read_to_end	3
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	C4A-C4B	primary_at_locus	mapq0	no_record	6071
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	C4A-C4B	primary_at_locus	mapq0	read_to_end	1557
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	C4A-C4B	primary_at_locus	mapq0	rejected	35
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	C4A-C4B	primary_at_locus	mapq>=1	no_record	2464
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	C4A-C4B	primary_at_locus	mapq>=1	read_to_end	731
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	C4A-C4B	primary_at_locus	mapq>=1	rejected	6
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	C4A-C4B	primary_elsewhere	mapq0	no_record	1
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	C4A-C4B	primary_elsewhere	mapq>=1	no_record	4
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	C4A-C4B	primary_elsewhere	mapq>=1	read_to_end	3
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	C4A-C4B	unmapped	NA	read_to_end	2
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	CD46	primary_at_locus	mapq>=1	no_record	9087
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	CD46	primary_at_locus	mapq>=1	read_to_end	2096
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	CD46	primary_at_locus	mapq>=1	rejected	27
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	CD46	primary_elsewhere	mapq>=1	no_record	8
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	CD46	unmapped	NA	no_record	4
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	CD46	unmapped	NA	read_to_end	2
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	CFB	primary_at_locus	mapq>=1	no_record	1997
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	CFB	primary_at_locus	mapq>=1	read_to_end	476
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	CFB	primary_at_locus	mapq>=1	rejected	3
+GRCh38 no-ALT analysis set, map-ont preset	alt-free	CFB	primary_elsewhere	mapq>=1	no_record	4
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	decoy_or_unplaced	mapq>=1	no_record	1
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	no_record	14589
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	read_to_end	2804
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq0	rejected	7804
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	no_record	4520
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	read_to_end	1154
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_at_locus	mapq>=1	rejected	2290
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	no_record	2
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	read_to_end	1
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq0	rejected	1
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	no_record	19
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	read_to_end	19
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	primary_elsewhere	mapq>=1	rejected	17
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	unmapped	NA	no_record	9
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	unmapped	NA	read_to_end	15
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	C4A-C4B	unmapped	NA	rejected	3
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CD46	decoy_or_unplaced	mapq>=1	read_to_end	1
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	no_record	24540
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	read_to_end	17948
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CD46	primary_at_locus	mapq>=1	rejected	254
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CD46	primary_elsewhere	mapq0	no_record	1
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CD46	primary_elsewhere	mapq0	read_to_end	3
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	no_record	31
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	read_to_end	17
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CD46	primary_elsewhere	mapq>=1	rejected	20
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CD46	unmapped	NA	no_record	8
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CD46	unmapped	NA	read_to_end	23
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	no_record	3189
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	read_to_end	669
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CFB	primary_at_locus	mapq>=1	rejected	1640
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CFB	primary_elsewhere	mapq0	read_to_end	1
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	no_record	4
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	read_to_end	5
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CFB	primary_elsewhere	mapq>=1	rejected	1
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CFB	unmapped	NA	no_record	2
+GRCh38 no-ALT analysis set, sr preset	ALT-bearing	CFB	unmapped	NA	read_to_end	3
+GRCh38 no-ALT analysis set, sr preset	alt-free	C4A-C4B	primary_at_locus	mapq0	no_record	6031
+GRCh38 no-ALT analysis set, sr preset	alt-free	C4A-C4B	primary_at_locus	mapq0	read_to_end	1546
+GRCh38 no-ALT analysis set, sr preset	alt-free	C4A-C4B	primary_at_locus	mapq0	rejected	35
+GRCh38 no-ALT analysis set, sr preset	alt-free	C4A-C4B	primary_at_locus	mapq>=1	no_record	2504
+GRCh38 no-ALT analysis set, sr preset	alt-free	C4A-C4B	primary_at_locus	mapq>=1	read_to_end	742
+GRCh38 no-ALT analysis set, sr preset	alt-free	C4A-C4B	primary_at_locus	mapq>=1	rejected	6
+GRCh38 no-ALT analysis set, sr preset	alt-free	C4A-C4B	primary_elsewhere	mapq0	no_record	1
+GRCh38 no-ALT analysis set, sr preset	alt-free	C4A-C4B	primary_elsewhere	mapq>=1	no_record	4
+GRCh38 no-ALT analysis set, sr preset	alt-free	C4A-C4B	primary_elsewhere	mapq>=1	read_to_end	3
+GRCh38 no-ALT analysis set, sr preset	alt-free	C4A-C4B	unmapped	NA	read_to_end	2
+GRCh38 no-ALT analysis set, sr preset	alt-free	CD46	primary_at_locus	mapq>=1	no_record	9088
+GRCh38 no-ALT analysis set, sr preset	alt-free	CD46	primary_at_locus	mapq>=1	read_to_end	2096
+GRCh38 no-ALT analysis set, sr preset	alt-free	CD46	primary_at_locus	mapq>=1	rejected	27
+GRCh38 no-ALT analysis set, sr preset	alt-free	CD46	primary_elsewhere	mapq>=1	no_record	8
+GRCh38 no-ALT analysis set, sr preset	alt-free	CD46	unmapped	NA	no_record	3
+GRCh38 no-ALT analysis set, sr preset	alt-free	CD46	unmapped	NA	read_to_end	2
+GRCh38 no-ALT analysis set, sr preset	alt-free	CFB	primary_at_locus	mapq>=1	no_record	1997
+GRCh38 no-ALT analysis set, sr preset	alt-free	CFB	primary_at_locus	mapq>=1	read_to_end	476
+GRCh38 no-ALT analysis set, sr preset	alt-free	CFB	primary_at_locus	mapq>=1	rejected	3
+GRCh38 no-ALT analysis set, sr preset	alt-free	CFB	primary_elsewhere	mapq>=1	no_record	4

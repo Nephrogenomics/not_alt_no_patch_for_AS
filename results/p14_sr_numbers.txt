@@ -1,0 +1,6 @@
+1673 genes, 325 disease genes
+  map-ont 400  below 0.8: 1511 genes, 288 disease genes | below 0.55: 1101, 201 | ACMG below 0.8: 6
+  sr 400       below 0.8: 1514 genes, 289 disease genes | below 0.55: 1105, 200 | ACMG below 0.8: 6
+  sr 450       below 0.8: 1501 genes, 286 disease genes | below 0.55: 1084, 193 | ACMG below 0.8: 6
+  sr 400 against map-ont 400: r = 0.993, median |difference| 0.014, largest 0.073, 13 genes change side of 0.8 (3 disease genes)
+  sr 450 against map-ont 400: r = 0.993, median |difference| 0.015, largest 0.085, 16 genes change side of 0.8 (4 disease genes)

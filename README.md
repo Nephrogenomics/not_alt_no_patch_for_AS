@@ -69,6 +69,8 @@ except where stated.
 | Depths and per-locus ratios from the sequence data | `cohort/reproduce_no_alt_no_patch.py` | per-sample gVCF and CRAM (not public) |
 | MinKNOW rejections (Additional file 3, Table S3) | `cohort/endreason_analysis.py <run-report dir> <sample key> <Additional file 2>` | run reports joined to read identifiers (not public) |
 | Additional file 6, clinical reach of the loss | `code/run_p14.sh`, `code/p14_gene_keep.py`, then `code/clinical_genes.py --af6` | hg38.p14 FASTA, GenCC export, ACMG SF list |
+| Additional file 10, emulation with the short-read preset | `code/run_p14_sr.sh`, then `code/p14_sr_compare.py` | work/p14 written by `code/run_p14.sh`, Additional file 6 |
+| Additional file 11, real read starts against MinKNOW records | `cohort/read_starts/read_starts.sbatch` | CRAM files and per-read run records (not public) |
 | Additional file 7 | `code/run_projected_bed.sh`, `code/summarize_projbed.py` (tables joined from `results/projbed_*`) | hg38.p14 FASTA |
 
 **MHC-wide depletion index** (Table 2; column `MHC_index_mean_depth` of Additional file 2): per sample, the
@@ -335,6 +337,34 @@ gene is below 0.8.
 - A gene value averages the gene ± 2 kb; a patch may cover only part of a gene.
 
 Full list: `results/clinical_genes_genes.tsv`; numbers: `results/clinical_genes_numbers.txt`.
+
+## Aligner preset of the decision (`code/run_p14_sr.sh`, Additional file 10)
+
+The adaptive-sampling guide of Oxford Nanopore states that the decision aligner uses the short-read preset of minimap2
+with modified parameters, which it does not give. The hg38.p14 emulation above uses `map-ont` on 400 bases; it was
+repeated with the standard `sr` preset on 400 and 450 bases (same molecules, references and rules).
+`results/emu_p14_sr_summary.tsv` holds the run, `results/p14_sr_gene_keep.tsv` the keep-rate per gene and
+`results/p14_sr_numbers.txt` the counts:
+
+| | map-ont, 400 b | sr, 400 b | sr, 450 b |
+|---|---|---|---|
+| genes below 0.8 (of 1,673) | 1,511 | 1,514 | 1,501 |
+| disease genes below 0.8 (of 325) | 288 | 289 | 286 |
+| genes below 0.55 | 1,101 | 1,105 | 1,084 |
+| disease genes below 0.55 | 201 | 200 | 193 |
+
+Gene by gene, sr on 450 bases against map-ont on 400 bases: r = 0.993, median absolute difference 0.015, largest 0.085;
+16 genes change side of 0.8. The run takes about 4 h and more than 30 GB of memory.
+
+## Real read starts against the instrument's records (`cohort/read_starts/`, Additional file 11)
+
+For the reads at CFB, C4A-C4B and CD46 that have a MinKNOW record (rejected or read to the end), the first 450 bases
+in the order of sequencing were aligned with minimap2 2.31 to hs38DH and to the GRCh38 no-ALT analysis set (`sr` and
+`map-ont`). `results/read_starts_crosstab.tsv` gives the counts by capture-reference group, locus, placement of the read
+start, mapping quality and record (39,631 reads with a record, 53 libraries; counts only). Against hs38DH with `sr`,
+85 % of the CFB read starts have their best alignment on an ALT contig in both groups, and 71 % of the reads were
+rejected when the capture reference held the ALT contigs against 0.6 % when it did not. Nearly all these alignments
+have a mapping quality of 0, so the agreement holds for a locus and not read by read. The sequence data are not public.
 
 ## Whole long reads, outside adaptive sampling (`code/run_fulllen.sh`)
 
